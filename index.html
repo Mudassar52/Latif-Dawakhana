@@ -1,0 +1,4236 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>لطیف دواخانہ - حکیم محمد لطیف عطاری</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Gulzar&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+  :root {
+    --green-dark: #1a4a2e;
+    --green-main: #2d7a4f;
+    --green-mid: #3a9e66;
+    --green-light: #e8f5ee;
+    --gold: #c9a84c;
+    --gold-light: #e8c97a;
+    --white: #ffffff;
+    --footer-green: #0f2d1c;
+    --text-dark: #1a2e1f;
+    --text-muted: #5a7a62;
+    --urdu-font: 'Noto Nastaliq Urdu', 'Gulzar', 'Jameel Noori Nastaleeq', serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: var(--urdu-font);
+    background: var(--white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+    font-size: 16px;
+    line-height: 2;
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--green-dark);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .header-top {
+    background: var(--green-main);
+    padding: 6px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.85);
+  }
+
+  .header-top i { color: var(--gold); margin-right: 6px; }
+
+  .header-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 14px 40px;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+  }
+
+  .logo-icon {
+    width: 52px; height: 52px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px; color: var(--green-dark);
+    box-shadow: 0 0 0 3px rgba(201,168,76,0.3);
+  }
+
+  .logo-text h1 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 24px;
+    color: var(--white);
+    line-height: 1.1;
+  }
+
+  .logo-text span {
+    font-size: 11px;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  /* ── NAV ── */
+  nav ul {
+    display: flex;
+    list-style: none;
+    gap: 6px;
+  }
+
+  nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 16px;
+    color: rgba(255,255,255,0.88);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    transition: all 0.25s;
+    letter-spacing: 0.3px;
+  }
+
+  nav ul li a i { color: var(--gold); font-size: 13px; }
+
+  nav ul li a:hover,
+  nav ul li a.active {
+    background: var(--green-main);
+    color: var(--white);
+  }
+
+  .header-actions {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .btn-cart {
+    background: var(--gold);
+    color: var(--green-dark);
+    border: none;
+    padding: 9px 20px;
+    border-radius: 25px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    transition: all 0.25s;
+    letter-spacing: 0.3px;
+  }
+
+  .btn-orders {
+    background: var(--gold);
+    color: var(--green-dark);
+    border: none;
+    width: 42px; height: 42px;
+    border-radius: 50%;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.25s;
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .btn-orders:hover {
+    background: var(--gold-light);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(201,168,76,0.45);
+  }
+
+  .orders-badge {
+    position: absolute;
+    top: -4px; right: -4px;
+    background: #e74c3c;
+    color: white;
+    font-size: 9px;
+    font-weight: 800;
+    min-width: 17px; height: 17px;
+    border-radius: 9px;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid var(--green-dark);
+    padding: 0 3px;
+  }
+
+  /* Hamburger always visible on ALL screens */
+  .mob-sidebar-toggle {
+    display: flex !important;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 8px 11px;
+    border-radius: 8px;
+    transition: all 0.2s;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .mob-sidebar-toggle:hover {
+    background: rgba(255,255,255,0.1);
+    border-color: rgba(255,255,255,0.5);
+  }
+
+  /* Logo img */
+  .logo-img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .logo-icon img { display: block; }
+
+  /* Sidebar logo img */
+  .sidebar-logo-img {
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 6px;
+  }
+
+  .sidebar-header { display: flex; flex-direction: column; align-items: center; }
+
+  /* Product img inside product-img div */
+  .product-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+
+  .product-img {
+    position: relative;
+  }
+
+  .product-img-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+  }
+
+  /* ── PRODUCT POPUP ── */
+  .popup-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.65);
+    z-index: 3000;
+    align-items: flex-end;
+    justify-content: center;
+    padding: 0;
+  }
+
+  @media (min-width: 600px) {
+    .popup-overlay {
+      align-items: center;
+      padding: 20px;
+    }
+  }
+
+  .popup-overlay.open { display: flex; }
+
+  .popup-box {
+    background: white;
+    border-radius: 24px 24px 0 0;
+    max-width: 100%;
+    width: 100%;
+    max-height: 92vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    box-shadow: 0 -8px 40px rgba(0,0,0,0.3);
+    animation: popupSlideUp 0.35s cubic-bezier(0.34,1.56,0.64,1);
+    position: relative;
+    direction: rtl;
+    text-align: right;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .popup-box::-webkit-scrollbar {
+    display: none;
+  }
+
+  @media (min-width: 600px) {
+    .popup-box {
+      border-radius: 20px;
+      max-width: 480px;
+      max-height: 90vh;
+      animation: popupIn 0.3s ease;
+    }
+  }
+
+  /* Drag handle for mobile */
+  .popup-box::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 4px;
+    background: #d4e8db;
+    border-radius: 2px;
+    margin: 10px auto 0;
+  }
+
+  @media (min-width: 600px) {
+    .popup-box::before { display: none; }
+  }
+
+  @keyframes popupIn {
+    from { opacity: 0; transform: scale(0.9) translateY(20px); }
+    to { opacity: 1; transform: scale(1) translateY(0); }
+  }
+
+  @keyframes popupSlideUp {
+    from { transform: translateY(100%); }
+    to { transform: translateY(0); }
+  }
+
+  .popup-img {
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(135deg, var(--green-light), #d0eada);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    position: relative;
+    overflow: hidden;
+    flex-shrink: 0;
+  }
+
+  .popup-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+
+  .popup-img-placeholder {
+    font-size: 80px;
+  }
+
+  .popup-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+
+  .popup-close:hover { background: rgba(0,0,0,0.75); }
+
+  .popup-body {
+    padding: 16px 20px 28px;
+    direction: rtl;
+    text-align: right;
+  }
+
+  @media (min-width: 600px) {
+    .popup-body { padding: 22px 24px 26px; }
+  }
+
+  .popup-badge {
+    display: inline-block;
+    background: var(--green-main);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+  }
+
+  .popup-badge.gold { background: var(--gold); color: var(--green-dark); }
+
+  .popup-body h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 24px;
+    color: var(--green-dark);
+    margin-bottom: 10px;
+  }
+
+  .popup-body p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 2;
+    margin-bottom: 18px;
+  }
+
+  .popup-price {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--green-main);
+    margin-bottom: 18px;
+    direction: ltr;
+    text-align: right;
+  }
+
+  .popup-price span {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+    font-weight: 400;
+  }
+
+  .popup-qty-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    direction: rtl;
+  }
+
+  .popup-qty-row label {
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--text-dark);
+  }
+
+  .qty-control {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    border: 2px solid #d4e8db;
+    border-radius: 25px;
+    overflow: hidden;
+  }
+
+  .qty-btn {
+    background: var(--green-light);
+    border: none;
+    width: 36px; height: 36px;
+    font-size: 16px;
+    cursor: pointer;
+    color: var(--green-dark);
+    font-weight: 700;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .qty-btn:hover { background: #c8e6d0; }
+
+  .qty-num {
+    width: 40px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 15px;
+    color: var(--green-dark);
+    border: none;
+    outline: none;
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+  }
+
+  .popup-name-row {
+    margin-bottom: 14px;
+  }
+
+  .popup-name-row label {
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--text-dark);
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .popup-name-row input {
+    width: 100%;
+    padding: 9px 14px;
+    border: 2px solid #d4e8db;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Noto Nastaliq Urdu', serif;
+    outline: none;
+    color: var(--text-dark);
+    transition: border-color 0.2s;
+    direction: rtl;
+    text-align: right;
+  }
+
+  .popup-name-row input:focus { border-color: var(--green-main); }
+
+  .btn-order-wa {
+    width: 100%;
+    background: #25d366;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 14px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: all 0.25s;
+    letter-spacing: 0.3px;
+  }
+
+  .btn-order-wa:hover {
+    background: #1fb358;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 20px rgba(37,211,102,0.4);
+  }
+
+  /* ── ORDERS PANEL ── */
+  .orders-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 2500;
+  }
+
+  .orders-overlay.open { display: block; }
+
+  .orders-panel {
+    position: fixed;
+    top: 0;
+    right: -420px;
+    width: 400px;
+    height: 100%;
+    background: white;
+    z-index: 2600;
+    overflow-y: auto;
+    transition: right 0.3s ease;
+    box-shadow: -4px 0 30px rgba(0,0,0,0.2);
+  }
+
+  .orders-panel.open { right: 0; }
+
+  .orders-header {
+    background: var(--green-dark);
+    color: white;
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .orders-header h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .orders-header h3 i { color: var(--gold); }
+
+  .orders-close {
+    background: rgba(255,255,255,0.12);
+    border: none;
+    color: white;
+    width: 34px; height: 34px;
+    border-radius: 50%;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+  }
+
+  .orders-close:hover { background: rgba(255,255,255,0.25); }
+
+  .orders-body { padding: 16px; }
+
+  .order-item {
+    background: var(--green-light);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    border: 1px solid #d4e8db;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .order-item-img {
+    width: 54px; height: 54px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+  }
+
+  .order-item-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .order-item-info { flex: 1; min-width: 0; }
+
+  .order-item-info h4 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 15px;
+    color: var(--green-dark);
+    margin-bottom: 3px;
+  }
+
+  .order-item-info p {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .order-item-price {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--green-main);
+    white-space: nowrap;
+  }
+
+  .order-remove {
+    background: none;
+    border: none;
+    color: #c0392b;
+    cursor: pointer;
+    font-size: 15px;
+    padding: 4px;
+    opacity: 0.7;
+    transition: opacity 0.2s;
+  }
+
+  .order-remove:hover { opacity: 1; }
+
+  .orders-empty {
+    text-align: center;
+    padding: 50px 20px;
+    color: var(--text-muted);
+  }
+
+  .orders-empty i { font-size: 48px; color: #c8e6d0; margin-bottom: 14px; display: block; }
+  .orders-empty p { font-size: 14px; }
+
+  .orders-footer {
+    padding: 16px;
+    border-top: 2px solid var(--green-light);
+    position: sticky;
+    bottom: 0;
+    background: white;
+  }
+
+  .orders-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+    font-weight: 700;
+    font-size: 16px;
+    color: var(--green-dark);
+  }
+
+  .orders-total span:last-child {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    color: var(--green-main);
+  }
+
+  .btn-wa-all {
+    width: 100%;
+    background: #25d366;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    transition: all 0.25s;
+  }
+
+  .btn-wa-all:hover { background: #1fb358; transform: translateY(-1px); }
+
+  /* ── SIDEBAR — Always hidden, shown via overlay on all devices ── */
+  .sidebar {
+    display: none !important;
+  }
+
+  /* ── LAYOUT WRAPPER ── */
+  .page-wrapper {
+    display: block;
+  }
+
+  .sidebar-header {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    padding: 18px 16px 14px;
+    text-align: center;
+  }
+
+  .sidebar-header i {
+    font-size: 28px;
+    color: var(--green-dark);
+    display: block;
+    margin-bottom: 5px;
+  }
+
+  .sidebar-header span {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--green-dark);
+    letter-spacing: 1px;
+  }
+
+  .sidebar-section {
+    padding: 0 0 0 0;
+    border-bottom: 1px solid rgba(255,255,255,0.07);
+    margin-bottom: 0;
+  }
+
+  .sidebar-section:last-child { border-bottom: none; }
+
+  .sidebar-title {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 14px 16px 8px;
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255,255,255,0.04);
+  }
+
+  .sidebar-title i { color: var(--gold); font-size: 11px; }
+
+  .sidebar-menu {
+    list-style: none;
+    padding-bottom: 6px;
+  }
+
+  .sidebar-menu li a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 16px;
+    color: rgba(255,255,255,0.72);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: all 0.2s;
+    border-left: 3px solid transparent;
+  }
+
+  .sidebar-menu li a i {
+    color: rgba(255,255,255,0.4);
+    width: 16px;
+    text-align: center;
+    font-size: 12px;
+    transition: color 0.2s;
+  }
+
+  .sidebar-menu li a:hover {
+    background: rgba(255,255,255,0.08);
+    border-left-color: var(--gold);
+    color: #fff;
+    padding-left: 22px;
+  }
+
+  .sidebar-menu li a:hover i { color: var(--gold); }
+
+  .sidebar-menu li a.active {
+    background: rgba(201,168,76,0.15);
+    border-left-color: var(--gold);
+    color: var(--gold-light);
+    font-weight: 700;
+  }
+
+  .sidebar-menu li a.active i { color: var(--gold); }
+
+  .sidebar-badge {
+    margin-left: auto;
+    background: var(--gold);
+    color: var(--green-dark);
+    font-size: 9px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 10px;
+  }
+
+  .sidebar-whatsapp {
+    margin: 12px 12px 16px;
+    background: #25d366;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    width: calc(100% - 24px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all 0.2s;
+    text-decoration: none;
+  }
+
+  .sidebar-whatsapp:hover {
+    background: #1fb358;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 14px rgba(37,211,102,0.35);
+  }
+
+  /* ── MAIN CONTENT ── */
+  .main-content {
+    flex: 1;
+    overflow: hidden;
+  }
+
+  /* ── HERO BANNER / SLIDER ── */
+  .hero-slider {
+    position: relative;
+    height: 480px;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.8s ease;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .slide.active { opacity: 1; }
+
+  /* Herbal themed gradient backgrounds with overlay patterns */
+  .slide-1 {
+    background: linear-gradient(135deg, #1a4a2e 0%, #2d7a4f 40%, #3a9e66 70%, #1a4a2e 100%);
+    position: relative;
+  }
+  .slide-2 {
+    background: linear-gradient(135deg, #0f2d1c 0%, #1a4a2e 40%, #2d7a4f 70%, #0f2d1c 100%);
+  }
+  .slide-3 {
+    background: linear-gradient(135deg, #2d5a1e 0%, #3a7a2f 50%, #1a4a2e 100%);
+  }
+
+  /* Decorative leaf patterns via CSS */
+  .slide::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(ellipse 80px 120px at 10% 50%, rgba(255,255,255,0.04) 0%, transparent 70%),
+      radial-gradient(ellipse 60px 90px at 90% 20%, rgba(255,255,255,0.05) 0%, transparent 70%),
+      radial-gradient(ellipse 100px 60px at 50% 90%, rgba(201,168,76,0.06) 0%, transparent 70%);
+  }
+
+  /* Big decorative herb icon per slide */
+  .slide-deco {
+    position: absolute;
+    right: 80px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 220px;
+    opacity: 0.07;
+    color: #fff;
+    pointer-events: none;
+  }
+
+  .slide-img {
+    position: absolute;
+    right: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 360px;
+    height: 360px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 6px solid rgba(201,168,76,0.5);
+    box-shadow: 0 0 60px rgba(0,0,0,0.4), 0 0 0 12px rgba(201,168,76,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,255,255,0.05);
+  }
+
+  .slide-img i {
+    font-size: 130px;
+    color: rgba(255,255,255,0.15);
+  }
+
+  /* Inner herb display */
+  .herb-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .herb-display i {
+    font-size: 100px !important;
+    color: rgba(255,255,255,0.2) !important;
+  }
+
+  .herb-display span {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 16px;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 2px;
+  }
+
+  .slide-content {
+    position: absolute;
+    left: 60px;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 500px;
+    color: var(--white);
+  }
+
+  .slide-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.25);
+    border: 1px solid rgba(201,168,76,0.5);
+    color: var(--gold-light);
+    padding: 5px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .slide-content h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 16px;
+    text-shadow: 0 2px 20px rgba(0,0,0,0.3);
+  }
+
+  .slide-content h2 em {
+    font-style: normal;
+    color: var(--gold-light);
+  }
+
+  .slide-content p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 28px;
+  }
+
+  .slide-btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    padding: 13px 30px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 18px rgba(201,168,76,0.4);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(201,168,76,0.55);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--white);
+    padding: 13px 30px;
+    border: 2px solid rgba(255,255,255,0.5);
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn-outline:hover {
+    background: rgba(255,255,255,0.12);
+    border-color: rgba(255,255,255,0.8);
+  }
+
+  /* Slider dots */
+  .slider-dots {
+    position: absolute;
+    bottom: 22px;
+    left: 60px;
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+  }
+
+  .dot {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    cursor: pointer;
+    transition: all 0.3s;
+    border: none;
+  }
+
+  .dot.active {
+    background: var(--gold);
+    width: 28px;
+    border-radius: 5px;
+  }
+
+  /* Slider arrows */
+  .slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    transition: all 0.25s;
+    font-size: 16px;
+  }
+
+  .slider-arrow:hover { background: var(--gold); color: var(--green-dark); border-color: var(--gold); }
+  .slider-prev { left: 16px; }
+  .slider-next { right: 16px; }
+
+  /* ── SECTION WRAPPER ── */
+  .section { padding: 60px 44px; }
+  .section-alt { background: var(--green-light); }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 44px;
+  }
+
+  .section-header .label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--green-main);
+    margin-bottom: 10px;
+  }
+
+  .section-header .label i { color: var(--gold); }
+
+  .section-header h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 36px;
+    color: var(--green-dark);
+    margin-bottom: 12px;
+  }
+
+  .section-header p {
+    color: var(--text-muted);
+    font-size: 15px;
+    max-width: 500px;
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  .divider {
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    border-radius: 2px;
+    margin: 16px auto 0;
+  }
+
+  /* ── PRODUCTS GRID ── */
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 24px;
+  }
+
+  .product-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 2px 16px rgba(26,74,46,0.08);
+    border: 1px solid #e2ede7;
+    transition: all 0.3s;
+    cursor: pointer;
+    position: relative;
+  }
+
+  .product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 36px rgba(26,74,46,0.16);
+  }
+
+  .product-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    background: var(--green-main);
+    color: white;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 3px 10px;
+    border-radius: 12px;
+    letter-spacing: 0.5px;
+    z-index: 2;
+  }
+
+  .product-badge.gold { background: var(--gold); color: var(--green-dark); }
+
+  .product-img {
+    height: 180px;
+    background: linear-gradient(135deg, var(--green-light), #d0eada);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 72px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .product-img::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 40px;
+    background: linear-gradient(to top, white, transparent);
+  }
+
+  .product-body {
+    padding: 16px;
+  }
+
+  .product-body h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 16px;
+    color: var(--green-dark);
+    margin-bottom: 6px;
+  }
+
+  .product-body p {
+    font-size: 12px;
+    color: var(--text-muted);
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+
+  .product-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .price {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--green-main);
+  }
+
+  .price span {
+    font-size: 11px;
+    color: var(--text-muted);
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+    font-weight: 400;
+  }
+
+  .btn-add {
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .btn-add:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(201,168,76,0.4);
+  }
+
+  /* ── CATEGORIES ── */
+  .categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 18px;
+  }
+
+  .cat-card {
+    background: white;
+    border-radius: 14px;
+    padding: 28px 16px;
+    text-align: center;
+    border: 2px solid #e2ede7;
+    cursor: pointer;
+    transition: all 0.3s;
+    text-decoration: none;
+    display: block;
+  }
+
+  .cat-card:hover {
+    border-color: var(--green-main);
+    background: var(--green-light);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(26,74,46,0.12);
+  }
+
+  .cat-icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+    display: block;
+  }
+
+  .cat-card h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 14px;
+    color: var(--green-dark);
+    margin-bottom: 4px;
+  }
+
+  .cat-card p {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  /* ── ABOUT HAKIM ── */
+  .about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+
+  .about-img-wrap {
+    position: relative;
+  }
+
+  .about-img {
+    width: 100%;
+    height: 380px;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 100px;
+    color: rgba(255,255,255,0.2);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-img::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at 30% 30%, rgba(201,168,76,0.15) 0%, transparent 60%);
+  }
+
+  .about-img-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    z-index: 1;
+    position: relative;
+  }
+
+  .about-img-inner i { font-size: 80px; color: rgba(255,255,255,0.25); }
+  .about-img-inner span {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 20px;
+    color: rgba(255,255,255,0.6);
+    letter-spacing: 2px;
+  }
+
+  .exp-badge {
+    position: absolute;
+    bottom: -20px;
+    right: -20px;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: var(--green-dark);
+    width: 100px; height: 100px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    box-shadow: 0 8px 24px rgba(201,168,76,0.4);
+    border: 4px solid white;
+  }
+
+  .exp-badge .num {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 28px;
+    line-height: 1;
+  }
+
+  .exp-badge .txt {
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    text-align: center;
+    line-height: 1.3;
+  }
+
+  .about-text h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 36px;
+    color: var(--green-dark);
+    margin-bottom: 8px;
+  }
+
+  .about-text .subtitle {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .about-text p {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+  }
+
+  .about-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 28px;
+  }
+
+  .stat-item {
+    background: var(--green-light);
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .stat-item i {
+    font-size: 26px;
+    color: var(--green-main);
+    width: 36px;
+    text-align: center;
+  }
+
+  .stat-item h4 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 22px;
+    color: var(--green-dark);
+    line-height: 1;
+  }
+
+  .stat-item p {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--footer-green);
+    color: rgba(255,255,255,0.8);
+    padding: 52px 44px 28px;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+
+  .footer-brand h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .footer-brand h3 i { color: var(--gold); }
+
+  .footer-brand p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 20px;
+  }
+
+  .social-links { display: flex; gap: 10px; }
+
+  .social-links a {
+    width: 38px; height: 38px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    color: rgba(255,255,255,0.7);
+    text-decoration: none;
+    font-size: 15px;
+    transition: all 0.2s;
+  }
+
+  .social-links a:hover {
+    background: var(--gold);
+    color: var(--green-dark);
+    border-color: var(--gold);
+  }
+
+  .footer-col h4 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 15px;
+    color: white;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid rgba(201,168,76,0.3);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .footer-col h4 i { color: var(--gold); font-size: 13px; }
+
+  .footer-col ul { list-style: none; }
+
+  .footer-col ul li {
+    margin-bottom: 10px;
+  }
+
+  .footer-col ul li a {
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: color 0.2s;
+  }
+
+  .footer-col ul li a i {
+    color: var(--gold);
+    font-size: 11px;
+    width: 14px;
+  }
+
+  .footer-col ul li a:hover { color: var(--gold-light); }
+
+  .footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.4);
+  }
+
+  .footer-bottom i { color: var(--gold); }
+
+  /* ── BG IMAGE SECTION (hero-style full bg) ── */
+  .bg-section {
+    position: relative;
+    background: linear-gradient(135deg, #0f2d1c 0%, #1a4a2e 50%, #2d7a4f 100%);
+    background-attachment: fixed;
+    padding: 70px 44px;
+    overflow: hidden;
+  }
+
+  .bg-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 300px 400px at 5% 50%, rgba(201,168,76,0.08) 0%, transparent 70%),
+      radial-gradient(ellipse 200px 300px at 95% 20%, rgba(255,255,255,0.03) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .bg-section-overlay {
+    position: absolute;
+    inset: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><circle cx="30" cy="30" r="1" fill="rgba(255,255,255,0.03)"/></svg>') repeat;
+    pointer-events: none;
+  }
+
+  .bg-section-content {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+  }
+
+  .bg-section-text h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 40px;
+    color: #fff;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .bg-section-text h2 em {
+    font-style: normal;
+    color: var(--gold-light);
+  }
+
+  .bg-section-text p {
+    color: rgba(255,255,255,0.75);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .bg-section-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(201,168,76,0.2);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    padding: 4px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .bg-section-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .bg-card {
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    transition: all 0.3s;
+  }
+
+  .bg-card:hover {
+    background: rgba(201,168,76,0.15);
+    border-color: rgba(201,168,76,0.4);
+    transform: translateY(-3px);
+  }
+
+  .bg-card i {
+    font-size: 28px;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .bg-card h4 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 15px;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+
+  .bg-card p {
+    font-size: 11px;
+    color: rgba(255,255,255,0.55);
+  }
+
+  /* ── IMAGE SCROLL BANNER ── */
+  .img-scroll-section {
+    padding: 50px 0 50px;
+    background: var(--green-light);
+    overflow: hidden;
+  }
+
+  .img-scroll-header {
+    text-align: center;
+    margin-bottom: 28px;
+    padding: 0 44px;
+  }
+
+  .img-scroll-header .label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--green-main);
+    margin-bottom: 8px;
+  }
+
+  .img-scroll-header .label i { color: var(--gold); }
+
+  .img-scroll-header h2 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 30px;
+    color: var(--green-dark);
+    margin-bottom: 6px;
+  }
+
+  .img-scroll-header p {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .img-scroll-track-wrap {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .img-scroll-track-wrap::before,
+  .img-scroll-track-wrap::after {
+    content: '';
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 60px;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .img-scroll-track-wrap::before {
+    left: 0;
+    background: linear-gradient(to right, var(--green-light), transparent);
+  }
+
+  .img-scroll-track-wrap::after {
+    right: 0;
+    background: linear-gradient(to left, var(--green-light), transparent);
+  }
+
+  .img-scroll-track {
+    display: flex;
+    gap: 16px;
+    padding: 10px 44px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    cursor: grab;
+    user-select: none;
+  }
+
+  .img-scroll-track::-webkit-scrollbar { display: none; }
+  .img-scroll-track.grabbing { cursor: grabbing; }
+
+  .img-scroll-item {
+    flex: 0 0 220px;
+    height: 160px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 2px solid rgba(255,255,255,0.8);
+    box-shadow: 0 4px 18px rgba(26,74,46,0.12);
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    transition: all 0.3s;
+    position: relative;
+    cursor: pointer;
+  }
+
+  .img-scroll-item:hover {
+    transform: scale(1.04);
+    box-shadow: 0 10px 30px rgba(26,74,46,0.22);
+    border-color: var(--gold);
+  }
+
+  /* When user adds real img tag inside */
+  .img-scroll-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .img-scroll-item .placeholder-icon {
+    font-size: 48px;
+    color: rgba(255,255,255,0.18);
+  }
+
+  .img-scroll-item .placeholder-txt {
+    font-size: 11px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 1px;
+    font-weight: 600;
+  }
+
+  .img-scroll-nav {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 18px;
+    padding: 0 44px;
+  }
+
+  .scroll-btn {
+    background: var(--green-dark);
+    color: white;
+    border: none;
+    width: 38px; height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 14px;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+
+  .scroll-btn:hover {
+    background: var(--gold);
+    color: var(--green-dark);
+  }
+
+  /* ── CATEGORY FILTER BUTTONS (above products) ── */
+  .cat-filter-bar {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+    justify-content: center;
+  }
+
+  .cat-filter-btn {
+    background: white;
+    color: var(--green-dark);
+    border: 2px solid #d4e8db;
+    padding: 7px 16px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+  }
+
+  .cat-filter-btn i { font-size: 11px; color: var(--green-main); }
+
+  .cat-filter-btn:hover,
+  .cat-filter-btn.active {
+    background: var(--green-dark);
+    color: #fff;
+    border-color: var(--green-dark);
+  }
+
+  .cat-filter-btn.active i,
+  .cat-filter-btn:hover i { color: var(--gold-light); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 1100px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  }
+
+  @media (max-width: 900px) {
+    .header-main { padding: 10px 14px; flex-wrap: wrap; gap: 8px; }
+    .header-top { padding: 5px 14px; font-size: 10px; }
+    nav ul { gap: 2px; }
+    nav ul li a { padding: 7px 10px; font-size: 12px; }
+    .slide-content { left: 16px; right: 16px; max-width: 100%; }
+    .slide-img { display: none; }
+    .hero-slider { height: 360px; }
+    .slide-content h2 { font-size: 32px; }
+    .section { padding: 36px 16px; }
+    .bg-section { padding: 40px 16px; }
+    .bg-section-content { grid-template-columns: 1fr; gap: 28px; }
+    .bg-section-text h2 { font-size: 28px; }
+    .about-section { grid-template-columns: 1fr; gap: 24px; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 20px; }
+    .footer { padding: 36px 16px 20px; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .categories-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+    .img-scroll-item { flex: 0 0 170px; height: 130px; }
+    .img-scroll-track { padding: 10px 16px; }
+    .img-scroll-header { padding: 0 16px; }
+    .img-scroll-nav { padding: 0 16px; }
+    .slider-dots { left: 16px; }
+  }
+
+  @media (max-width: 600px) {
+    .header-top { display: none; }
+    .header-main { padding: 8px 12px; }
+    .logo-text h1 { font-size: 18px; }
+    .logo-text span { font-size: 9px; }
+    .logo-icon { width: 40px; height: 40px; font-size: 17px; }
+    nav { display: none; }
+    .mob-nav-open nav { display: block; position: fixed; top: 58px; left: 0; right: 0; background: var(--green-dark); padding: 10px 0; z-index: 999; }
+    .mob-nav-open nav ul { flex-direction: column; gap: 0; }
+    .mob-nav-open nav ul li a { padding: 12px 20px; border-radius: 0; }
+    .btn-cart span { display: none; }
+    .hero-slider { height: 300px; }
+    .slide-content h2 { font-size: 24px; }
+    .slide-content p { font-size: 13px; }
+    .slide-btns { flex-direction: column; gap: 8px; }
+    .btn-primary, .btn-outline { padding: 10px 20px; font-size: 12px; }
+    .products-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .product-img { height: 130px; font-size: 48px; }
+    .product-body { padding: 10px; }
+    .product-body h3 { font-size: 13px; }
+    .product-body p { font-size: 11px; }
+    .price { font-size: 16px; }
+    .btn-add { padding: 6px 10px; font-size: 11px; }
+    .categories-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .cat-card { padding: 18px 10px; }
+    .cat-icon { font-size: 28px; }
+    .cat-card h3 { font-size: 12px; }
+    .section { padding: 28px 12px; }
+    .section-header h2 { font-size: 26px; }
+    .bg-section { padding: 28px 12px; }
+    .bg-section-text h2 { font-size: 22px; }
+    .bg-section-cards { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .about-section { gap: 20px; }
+    .about-img { height: 240px; }
+    .about-text h2 { font-size: 26px; }
+    .about-stats { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .stat-item { padding: 12px; gap: 10px; }
+    .stat-item h4 { font-size: 18px; }
+    .footer-grid { grid-template-columns: 1fr; gap: 16px; }
+    footer { padding: 28px 12px 16px; }
+    .footer-bottom { flex-direction: column; gap: 6px; text-align: center; }
+    .img-scroll-item { flex: 0 0 140px; height: 110px; }
+    .img-scroll-header h2 { font-size: 22px; }
+    .cat-filter-btn { padding: 6px 12px; font-size: 11px; }
+    .exp-badge { width: 80px; height: 80px; bottom: -16px; right: -10px; }
+    .exp-badge .num { font-size: 22px; }
+  }
+
+  @media (max-width: 380px) {
+    .products-grid { grid-template-columns: 1fr; }
+    .categories-grid { grid-template-columns: repeat(2, 1fr); }
+    .slide-content h2 { font-size: 20px; }
+    .hero-slider { height: 280px; }
+  }
+
+  /* Mobile hamburger button — kept for reference, overridden above */
+  /* .mob-sidebar-toggle already shown above */
+
+  /* Universal sidebar overlay — works on all screen sizes */
+  .mob-sidebar-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.55);
+    z-index: 1500;
+  }
+
+  .mob-sidebar-overlay.open { display: block; }
+
+  .mob-sidebar {
+    position: fixed;
+    top: 0; left: -280px;
+    width: 260px;
+    height: 100%;
+    background: linear-gradient(180deg, #0f2d1c, #1a4a2e);
+    z-index: 1600;
+    overflow-y: auto;
+    transition: left 0.3s ease;
+    padding-bottom: 30px;
+  }
+
+  .mob-sidebar.open { left: 0; }
+
+  .mob-sidebar-close {
+    background: rgba(255,255,255,0.08);
+    border: none;
+    color: white;
+    padding: 14px 16px;
+    width: 100%;
+    text-align: right;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  /* ── HOME SECTION ── */
+  .home-section {
+    min-height: 92vh;
+    background: linear-gradient(135deg, #0a1f12 0%, #1a4a2e 40%, #2d7a4f 80%, #1a4a2e 100%);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 60px 80px;
+    position: relative;
+    overflow: hidden;
+    gap: 40px;
+  }
+
+  /* Animated background blobs */
+  .home-bg-blob {
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+    animation: blobFloat 8s ease-in-out infinite;
+    opacity: 0.12;
+  }
+
+  .blob1 {
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, var(--gold) 0%, transparent 70%);
+    top: -120px; left: -120px;
+    animation-delay: 0s;
+  }
+
+  .blob2 {
+    width: 350px; height: 350px;
+    background: radial-gradient(circle, #3a9e66 0%, transparent 70%);
+    bottom: -80px; right: 200px;
+    animation-delay: 3s;
+  }
+
+  .blob3 {
+    width: 250px; height: 250px;
+    background: radial-gradient(circle, rgba(201,168,76,0.6) 0%, transparent 70%);
+    top: 30%; left: 40%;
+    animation-delay: 5s;
+    opacity: 0.06;
+  }
+
+  @keyframes blobFloat {
+    0%, 100% { transform: scale(1) translate(0,0); }
+    33% { transform: scale(1.08) translate(20px,-15px); }
+    66% { transform: scale(0.95) translate(-10px,20px); }
+  }
+
+  /* Left content */
+  .home-content {
+    flex: 1;
+    z-index: 2;
+    max-width: 520px;
+  }
+
+  .home-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(201,168,76,0.18);
+    border: 1px solid rgba(201,168,76,0.4);
+    color: var(--gold-light);
+    padding: 7px 18px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 24px;
+  }
+
+  .home-tag-dot {
+    width: 7px; height: 7px;
+    background: #4ade80;
+    border-radius: 50%;
+    animation: pulse-dot 1.8s ease-in-out infinite;
+    flex-shrink: 0;
+  }
+
+  @keyframes pulse-dot {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(0.7); }
+  }
+
+  .home-title {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 60px;
+    font-weight: 700;
+    color: white;
+    line-height: 1.1;
+    margin-bottom: 22px;
+    text-shadow: 0 2px 30px rgba(0,0,0,0.3);
+  }
+
+  .home-title em {
+    font-style: normal;
+    color: var(--gold-light);
+    display: inline-block;
+    position: relative;
+  }
+
+  .home-title em::after {
+    content: '';
+    position: absolute;
+    bottom: 2px; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light), transparent);
+    border-radius: 2px;
+  }
+
+  .home-subtitle {
+    font-size: 16px;
+    color: rgba(255,255,255,0.78);
+    line-height: 1.8;
+    margin-bottom: 32px;
+    max-width: 440px;
+  }
+
+  .home-btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+  }
+
+  .btn-home-wa {
+    background: #25d366;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s;
+    box-shadow: 0 4px 18px rgba(37,211,102,0.35);
+  }
+
+  .btn-home-wa:hover {
+    background: #1fb358;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(37,211,102,0.5);
+  }
+
+  .home-stats {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+  }
+
+  .home-stat {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+
+  .home-stat-num {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--gold-light);
+    line-height: 1;
+  }
+
+  .home-stat-lbl {
+    font-size: 11px;
+    color: rgba(255,255,255,0.55);
+    letter-spacing: 0.5px;
+    font-weight: 600;
+  }
+
+  .home-stat-divider {
+    width: 1px;
+    height: 36px;
+    background: rgba(255,255,255,0.18);
+  }
+
+  /* Right visual */
+  .home-visual {
+    flex: 0 0 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .home-circle-outer {
+    width: 380px; height: 380px;
+    border-radius: 50%;
+    background: rgba(201,168,76,0.08);
+    border: 1px solid rgba(201,168,76,0.2);
+    display: flex; align-items: center; justify-content: center;
+    animation: rotateCircle 20s linear infinite;
+  }
+
+  @keyframes rotateCircle {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .home-circle-mid {
+    width: 320px; height: 320px;
+    border-radius: 50%;
+    background: rgba(45,122,79,0.2);
+    border: 2px dashed rgba(201,168,76,0.3);
+    display: flex; align-items: center; justify-content: center;
+    animation: rotateCircle 20s linear infinite reverse;
+  }
+
+  .home-circle-inner {
+    width: 260px; height: 260px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(26,74,46,0.9), rgba(45,122,79,0.8));
+    border: 4px solid rgba(201,168,76,0.5);
+    box-shadow: 0 0 0 12px rgba(201,168,76,0.08), 0 20px 60px rgba(0,0,0,0.4);
+    display: flex; align-items: center; justify-content: center;
+    overflow: hidden;
+    animation: rotateCircle 0s linear;
+  }
+
+  .home-hero-img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+
+  .home-circle-inner {
+    position: relative;
+  }
+
+  .home-hero-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .home-hero-placeholder i {
+    font-size: 70px;
+    color: rgba(255,255,255,0.2);
+  }
+
+  .home-hero-placeholder span {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 14px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 3px;
+  }
+
+  /* Floating badges */
+  .home-badge {
+    position: absolute;
+    background: white;
+    border-radius: 12px;
+    padding: 10px 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    animation: floatBadge 4s ease-in-out infinite;
+  }
+
+  .home-badge i {
+    font-size: 20px;
+    color: var(--green-main);
+  }
+
+  .home-badge div {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+  }
+
+  .home-badge strong {
+    font-size: 13px;
+    color: var(--green-dark);
+    line-height: 1;
+    font-weight: 800;
+  }
+
+  .home-badge span {
+    font-size: 10px;
+    color: var(--text-muted);
+  }
+
+  .home-badge-1 { top: 30px; left: -30px; animation-delay: 0s; }
+  .home-badge-2 { bottom: 40px; left: -20px; animation-delay: 1.5s; }
+  .home-badge-3 { top: 60px; right: -20px; animation-delay: 3s; }
+
+  @keyframes floatBadge {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+  }
+
+  /* Scroll hint */
+  .home-scroll-hint {
+    position: absolute;
+    bottom: 28px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255,255,255,0.4);
+    font-size: 11px;
+    letter-spacing: 1px;
+    z-index: 2;
+  }
+
+  .home-scroll-mouse {
+    width: 22px; height: 36px;
+    border: 2px solid rgba(255,255,255,0.3);
+    border-radius: 11px;
+    display: flex;
+    justify-content: center;
+    padding-top: 6px;
+  }
+
+  .home-scroll-wheel {
+    width: 4px; height: 8px;
+    background: rgba(255,255,255,0.5);
+    border-radius: 2px;
+    animation: scrollWheel 1.8s ease-in-out infinite;
+  }
+
+  @keyframes scrollWheel {
+    0% { opacity: 1; transform: translateY(0); }
+    80% { opacity: 0; transform: translateY(10px); }
+    100% { opacity: 0; transform: translateY(0); }
+  }
+
+  /* ── GALLERY SLIDESHOW ── */
+  .gallery-slideshow {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(26,74,46,0.2);
+  }
+
+  .gallery-slides-wrap {
+    position: relative;
+    height: 420px;
+  }
+
+  .gallery-slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 0.7s ease;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .gallery-slide.active { opacity: 1; }
+
+  .gallery-slide img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
+
+  .gallery-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .gallery-placeholder i {
+    font-size: 80px;
+    color: rgba(255,255,255,0.18);
+  }
+
+  .gallery-placeholder span {
+    font-size: 14px;
+    color: rgba(255,255,255,0.4);
+    letter-spacing: 2px;
+    font-weight: 600;
+  }
+
+  .gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255,255,255,0.18);
+    border: 1px solid rgba(255,255,255,0.35);
+    color: white;
+    width: 46px; height: 46px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    cursor: pointer;
+    z-index: 10;
+    font-size: 16px;
+    transition: all 0.25s;
+  }
+
+  .gallery-arrow:hover { background: var(--gold); color: var(--green-dark); border-color: var(--gold); }
+  .gallery-prev { left: 16px; }
+  .gallery-next { right: 16px; }
+
+  .gallery-dots {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+    z-index: 10;
+  }
+
+  .gallery-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.4);
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .gallery-dot.active {
+    background: var(--gold);
+    width: 24px;
+    border-radius: 5px;
+  }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials-section { background: var(--green-light); }
+
+  .testimonials-slider {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .testimonials-track {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    transition: transform 0.5s ease;
+  }
+
+  .testimonial-card {
+    background: white;
+    border-radius: 18px;
+    padding: 26px;
+    box-shadow: 0 4px 20px rgba(26,74,46,0.08);
+    border: 1px solid #e2ede7;
+    transition: all 0.3s;
+  }
+
+  .testimonial-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 36px rgba(26,74,46,0.14);
+  }
+
+  .testi-stars {
+    color: var(--gold);
+    font-size: 16px;
+    margin-bottom: 14px;
+    letter-spacing: 2px;
+  }
+
+  .testi-text {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-style: italic;
+  }
+
+  .testi-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .testi-avatar {
+    width: 44px; height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-main));
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .testi-avatar i {
+    font-size: 20px;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .testi-author strong {
+    display: block;
+    font-size: 14px;
+    color: var(--green-dark);
+    font-weight: 700;
+  }
+
+  .testi-author span {
+    font-size: 11px;
+    color: var(--text-muted);
+  }
+
+  .testi-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .testi-btn {
+    background: var(--green-dark);
+    color: white;
+    border: none;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: all 0.2s;
+  }
+
+  .testi-btn:hover { background: var(--gold); color: var(--green-dark); }
+
+  .testi-dots { display: flex; gap: 8px; align-items: center; }
+
+  .testi-dot {
+    width: 9px; height: 9px;
+    border-radius: 50%;
+    background: #c8e6d0;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+  }
+
+  .testi-dot.active { background: var(--green-dark); width: 22px; border-radius: 5px; }
+
+  /* ── BLOG SECTION ── */
+  .blog-section { background: #f7fbf9; }
+
+  .blog-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    margin-top: 10px;
+  }
+
+  .blog-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(26,74,46,0.09);
+    border: 1px solid #e2ede7;
+    transition: all 0.3s;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 40px rgba(26,74,46,0.16);
+  }
+
+  .blog-img {
+    height: 180px;
+    background: linear-gradient(135deg, var(--green-dark), var(--green-mid));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .blog-img-placeholder i {
+    font-size: 64px;
+    color: rgba(255,255,255,0.18);
+  }
+
+  .blog-body {
+    padding: 22px 20px 24px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .blog-meta {
+    font-size: 11px;
+    color: var(--text-muted);
+    margin-bottom: 10px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .blog-meta i { color: var(--gold); margin-right: 3px; }
+
+  .blog-body h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 19px;
+    color: var(--green-dark);
+    margin-bottom: 10px;
+    line-height: 1.35;
+  }
+
+  .blog-body p {
+    font-size: 13px;
+    color: var(--text-muted);
+    line-height: 1.75;
+    margin-bottom: 18px;
+    flex: 1;
+  }
+
+  .blog-read-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: #25d366;
+    color: white;
+    padding: 9px 18px;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.25s;
+    align-self: flex-start;
+  }
+
+  .blog-read-btn:hover {
+    background: #1fb358;
+    transform: translateY(-1px);
+    box-shadow: 0 5px 16px rgba(37,211,102,0.4);
+  }
+
+  /* ── CONTACT SECTION ── */
+  .contact-section { background: var(--white); }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: start;
+    margin-top: 10px;
+  }
+
+  .contact-info-col {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .contact-info-card {
+    background: var(--green-light);
+    border-radius: 14px;
+    padding: 18px 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    border: 1px solid #d4e8db;
+    transition: all 0.25s;
+  }
+
+  .contact-info-card:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 22px rgba(26,74,46,0.1);
+  }
+
+  .contact-info-icon {
+    width: 50px; height: 50px;
+    min-width: 50px;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--green-main), var(--green-mid));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 20px;
+    color: white;
+  }
+
+  .contact-info-body h4 {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--green-dark);
+    margin-bottom: 3px;
+  }
+
+  .contact-info-body a {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--green-main);
+    text-decoration: none;
+    display: block;
+    margin-bottom: 3px;
+    transition: color 0.2s;
+  }
+
+  .contact-info-body a:hover { color: var(--green-dark); }
+
+  .contact-info-body p {
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  .contact-form-col {}
+
+  .contact-form-card {
+    background: var(--green-dark);
+    border-radius: 20px;
+    padding: 32px 30px;
+    color: white;
+  }
+
+  .contact-form-card h3 {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 24px;
+    color: var(--gold-light);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .contact-form-card h3 i { color: var(--gold); }
+
+  .contact-form-card > p {
+    font-size: 14px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 24px;
+  }
+
+  .cf-row { margin-bottom: 14px; }
+
+  .cf-input {
+    width: 100%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    border: 1.5px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.07);
+    color: white;
+    font-size: 14px;
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  .cf-input::placeholder { color: rgba(255,255,255,0.45); }
+  .cf-input:focus { border-color: var(--gold); background: rgba(255,255,255,0.12); }
+
+  .cf-textarea { resize: vertical; min-height: 100px; }
+
+  .cf-submit-btn {
+    width: 100%;
+    background: #25d366;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 800;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', serif;
+    transition: all 0.25s;
+    margin-top: 6px;
+  }
+
+  .cf-submit-btn:hover {
+    background: #1fb358;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(37,211,102,0.45);
+  }
+
+  /* ── RESPONSIVE: Blog & Contact ── */
+  @media (max-width: 900px) {
+    .blog-grid { grid-template-columns: 1fr 1fr; gap: 16px; }
+    .contact-grid { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  @media (max-width: 600px) {
+    .blog-grid { grid-template-columns: 1fr; gap: 16px; }
+    .blog-img { height: 160px; }
+    .contact-form-card { padding: 22px 18px; }
+    .contact-grid { gap: 18px; }
+  }
+
+  /* ── SCROLL ANIMATIONS — Safe version ── */
+  .anim-hidden {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.55s ease, transform 0.55s ease;
+  }
+  .anim-hidden.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── BACK TO TOP ── */
+  #backToTop {
+    display: none;
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    width: 46px; height: 46px;
+    background: var(--green-main);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 18px rgba(45,122,79,0.45);
+    z-index: 999;
+    transition: all 0.25s;
+  }
+  #backToTop:hover { background: var(--green-dark); transform: translateY(-3px); }
+
+  /* Header smooth hide/show transition */
+  header { transition: transform 0.3s ease; }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Footer grid 3 cols */
+  .footer-grid { grid-template-columns: 2fr 1fr 1fr; }
+
+  /* ── URDU FONT — Applied globally ── */
+  h1, h2, h3, h4, h5, h6,
+  p, span, a, button, input, textarea, label, div,
+  .logo-text h1, .logo-text span,
+  .home-title, .home-subtitle,
+  .section-header h2, .section-header p,
+  .product-body h3, .product-body p,
+  .popup-body h2, .popup-body p,
+  .testi-text, .testi-author strong,
+  .blog-body h3, .blog-body p,
+  .about-text h2, .about-text p,
+  .footer-brand h3, .footer-brand p,
+  .footer-col h4, .footer-col li a,
+  .sidebar-title, .sidebar-menu li a,
+  .orders-header h3, .contact-form-card h3 {
+    font-family: var(--urdu-font) !important;
+    line-height: 2 !important;
+  }
+
+  /* Numbers stay LTR */
+  .price, .home-stat-num, .exp-badge .num,
+  .stat-item h4, .orders-badge,
+  .popup-price, .order-item-price {
+    direction: ltr;
+    unicode-bidi: embed;
+  }
+
+  /* Adjust font sizes for Nastaliq (needs slightly larger) */
+  .logo-text h1 { font-size: 22px !important; }
+  .home-title { font-size: 54px !important; line-height: 1.6 !important; }
+  .section-header h2 { font-size: 34px !important; line-height: 1.7 !important; }
+  .product-body h3 { font-size: 16px !important; }
+  nav ul li a { font-size: 15px !important; }
+  .sidebar-menu li a { font-size: 15px !important; }
+
+  @media (max-width: 600px) {
+    .home-title { font-size: 32px !important; }
+    .section-header h2 { font-size: 26px !important; }
+  }
+
+  /* ── RESPONSIVE UPDATES ── */
+  @media (max-width: 1100px) {
+    .home-section { padding: 50px 30px 70px; }
+    .home-title { font-size: 48px; }
+    .home-visual { flex: 0 0 320px; }
+    .home-circle-outer { width: 310px; height: 310px; }
+    .home-circle-mid { width: 260px; height: 260px; }
+    .home-circle-inner { width: 210px; height: 210px; }
+    .testimonials-track { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @media (max-width: 900px) {
+    .home-section { flex-direction: column; padding: 40px 20px 60px; min-height: auto; text-align: center; }
+    .home-content { max-width: 100%; }
+    .home-btns { justify-content: center; }
+    .home-stats { justify-content: center; }
+    .home-visual { flex: none; width: 280px; height: 280px; }
+    .home-circle-outer { width: 280px; height: 280px; }
+    .home-circle-mid { width: 230px; height: 230px; }
+    .home-circle-inner { width: 185px; height: 185px; }
+    .home-badge-1, .home-badge-3 { display: none; }
+    .home-badge-2 { bottom: 10px; left: 10px; }
+    .gallery-slides-wrap { height: 280px; }
+    .testimonials-track { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 600px) {
+    .home-title { font-size: 36px; }
+    .home-subtitle { font-size: 14px; }
+    .gallery-slides-wrap { height: 220px; }
+  }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="header-main">
+    <a href="#" class="logo">
+      <div class="logo-icon">
+        <img src="./logo.png" alt="Latif Dawakhana Logo" class="logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+        <i class="fas fa-leaf" style="display:none;"></i>
+      </div>
+      <div class="logo-text">
+        <h1>لطیف دواخانہ</h1>
+        <span>حکیم محمد لطیف عطاری</span>
+      </div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="#" class="active"><i class="fas fa-home"></i> ہوم</a></li>
+        <li><a href="#products"><i class="fas fa-flask"></i> پروڈکٹس</a></li>
+        <li><a href="#about"><i class="fas fa-user-md"></i> ہمارے بارے میں</a></li>
+        <li><a href="#contact"><i class="fas fa-phone"></i> رابطہ</a></li>
+        <li><a href="#blog"><i class="fas fa-blog"></i> بلاگ</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="mob-sidebar-toggle" onclick="openMobSidebar()"><i class="fas fa-bars"></i></button>
+      <button class="btn-orders" onclick="openOrdersPanel()" title="میرے آرڈرز"><i class="fas fa-list-alt"></i><span class="orders-badge" id="ordersCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE SIDEBAR OVERLAY -->
+<div class="mob-sidebar-overlay" id="mobOverlay" onclick="closeMobSidebar()"></div>
+<div class="mob-sidebar" id="mobSidebar">
+  <button class="mob-sidebar-close" onclick="closeMobSidebar()"><i class="fas fa-times"></i></button>
+  <div class="sidebar-header">
+    <img src="./logo.png" alt="Logo" class="sidebar-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+    <i class="fas fa-leaf" style="display:none;font-size:28px;color:var(--green-dark);"></i>
+    <span>لطیف دواخانہ</span>
+  </div>
+  <div class="sidebar-section">
+    <div class="sidebar-title"><i class="fas fa-bars"></i> نیویگیشن</div>
+    <ul class="sidebar-menu">
+      <li><a href="#" class="active" onclick="closeMobSidebar()"><i class="fas fa-home"></i> ہوم</a></li>
+      <li><a href="#about" onclick="closeMobSidebar()"><i class="fas fa-user-md"></i> ہمارے بارے میں</a></li>
+      <li><a href="#products" onclick="closeMobSidebar()"><i class="fas fa-flask"></i> پروڈکٹس</a></li>
+      <li><a href="#contact" onclick="closeMobSidebar()"><i class="fas fa-phone"></i> رابطہ</a></li>
+      <li><a href="#blog" onclick="closeMobSidebar()"><i class="fas fa-blog"></i> بلاگ</a></li>
+    </ul>
+  </div>
+  <a href="https://wa.me/923287458137" target="_blank" class="sidebar-whatsapp"><i class="fab fa-whatsapp"></i> واٹس ایپ کریں</a>
+</div>
+
+<!-- PAGE WRAPPER -->
+<div class="page-wrapper">
+
+  <!-- SIDEBAR (Desktop) -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <img src="logo.png" alt="Logo" class="sidebar-logo-img" onerror="this.style.display='none';this.nextElementSibling.style.display='block'">
+      <i class="fas fa-leaf" style="display:none;font-size:28px;color:var(--green-dark);"></i>
+      <span>لطیف دواخانہ</span>
+    </div>
+
+    <div class="sidebar-section" style="border-bottom:none;">
+      <div class="sidebar-title"><i class="fas fa-bars"></i> نیویگیشن</div>
+      <ul class="sidebar-menu">
+        <li><a href="#" class="active"><i class="fas fa-home"></i> ہوم</a></li>
+        <li><a href="#about"><i class="fas fa-user-md"></i> ہمارے بارے میں</a></li>
+        <li><a href="#products"><i class="fas fa-flask"></i> پروڈکٹس</a></li>
+        <li><a href="#contact"><i class="fas fa-phone"></i> رابطہ</a></li>
+        <li><a href="#blog"><i class="fas fa-blog"></i> بلاگ</a></li>
+      </ul>
+      <a href="https://wa.me/923287458137" target="_blank" class="sidebar-whatsapp"><i class="fab fa-whatsapp"></i> واٹس ایپ کریں</a>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+
+    <!-- HOME SECTION -->
+    <section class="home-section" id="hero">
+      <!-- Animated background blobs -->
+      <div class="home-bg-blob blob1"></div>
+      <div class="home-bg-blob blob2"></div>
+      <div class="home-bg-blob blob3"></div>
+
+      <!-- Left content -->
+      <div class="home-content">
+        <div class="home-tag">
+          <span class="home-tag-dot"></span>
+          <i class="fas fa-leaf"></i> 100% قدرتی — کوئی سائیڈ ایفیکٹ نہیں
+        </div>
+        <h1 class="home-title">
+          لطیف دواخانہ
+          <em>اصلی ہربل</em><br>
+          دواخانہ
+        </h1>
+        <p class="home-subtitle">
+          14 سال کے تجربے اور قدیم حکمت سے تیار نسخے — ہزاروں مریضوں نے شفا پائی ہے۔ آپ بھی قدرتی علاج کی طرف قدم بڑھائیں۔
+        </p>
+        <div class="home-btns">
+          <a href="#products" class="btn-primary"><i class="fas fa-flask"></i> پروڈکٹس دیکھیں</a>
+          <a href="https://wa.me/923287458137" target="_blank" class="btn-home-wa"><i class="fab fa-whatsapp"></i> مشورہ لیں</a>
+        </div>
+        <div class="home-stats">
+          <div class="home-stat">
+            <span class="home-stat-num">550+</span>
+            <span class="home-stat-lbl">خوش مریض</span>
+          </div>
+          <div class="home-stat-divider"></div>
+          <div class="home-stat">
+            <span class="home-stat-num">100+</span>
+            <span class="home-stat-lbl">نسخے</span>
+          </div>
+          <div class="home-stat-divider"></div>
+          <div class="home-stat">
+            <span class="home-stat-num">14+</span>
+            <span class="home-stat-lbl">سال تجربہ</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right visual -->
+      <div class="home-visual">
+        <div class="home-circle-outer">
+          <div class="home-circle-mid">
+            <div class="home-circle-inner">
+              <img src="./WhatsApp Image 2026-03-15 at 7.45.04 PM.jpeg" alt="Hakeem Muhammad Latif Attari" class="home-hero-img" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+              <div class="home-hero-placeholder">
+                <i class="fas fa-mortar-pestle"></i>
+                <span>لطیف دواخانہ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Floating badges -->
+        <div class="home-badge home-badge-1">
+          <i class="fas fa-leaf"></i>
+          <div><strong>100%</strong><span>قدرتی</span></div>
+        </div>
+        <div class="home-badge home-badge-2">
+          <i class="fas fa-shipping-fast"></i>
+          <div><strong>تیز</strong><span>ڈیلیوری</span></div>
+        </div>
+        <div class="home-badge home-badge-3">
+          <i class="fas fa-star"></i>
+          <div><strong>5★</strong><span>ریٹنگ</span></div>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="home-scroll-hint">
+        <div class="home-scroll-mouse"><div class="home-scroll-wheel"></div></div>
+        <span>نیچے اسکرول کریں</span>
+      </div>
+    </section>
+
+    <!-- BG IMAGE SECTION -->
+    <section class="bg-section">
+      <div class="bg-section-overlay"></div>
+      <div class="bg-section-content">
+        <div class="bg-section-text">
+          <div class="bg-section-label"><i class="fas fa-shield-alt"></i> ہمارے اصول</div>
+          <h2>قدرت کی <em>طاقت</em>،<br>آزمودہ <em>حکمت</em></h2>
+          <p>حکیم محمد لطیف عطاری کے ہر نسخے میں سالوں کی محنت اور قدیم کتابوں کا علم شامل ہے۔ کوئی کیمیکل نہیں، کوئی سائیڈ ایفیکٹ نہیں — صرف خالص قدرتی اجزاء۔</p>
+          <a href="#products" class="btn-primary"><i class="fas fa-flask"></i> ابھی آرڈر کریں</a>
+        </div>
+        <div class="bg-section-cards">
+          <div class="bg-card">
+            <i class="fas fa-leaf"></i>
+            <h4>100% قدرتی</h4>
+            <p>صرف خالص جڑی بوٹیاں</p>
+          </div>
+          <div class="bg-card">
+            <i class="fas fa-award"></i>
+            <h4>14+ سال</h4>
+            <p>پر تجربہ حکیم</p>
+          </div>
+          <div class="bg-card">
+            <i class="fas fa-users"></i>
+            <h4>550+</h4>
+            <p>خوش مریض</p>
+          </div>
+          <div class="bg-card">
+            <i class="fas fa-shipping-fast"></i>
+            <h4>پورے پاکستان</h4>
+            <p>ڈیلیوری دستیاب</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT GALLERY SLIDESHOW -->
+    <section class="img-scroll-section" id="gallery">
+      <div class="img-scroll-header">
+        <div class="label"><i class="fas fa-images"></i> ہمارے پروڈکٹس</div>
+        <h2>پروڈکٹ گیلری</h2>
+        <p>ہمارے قدرتی نسخوں کی جھلک</p>
+      </div>
+      <div class="gallery-slideshow">
+        <div class="gallery-slides-wrap" id="gallerySlidesWrap">
+          <div class="gallery-slide active">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.11 AM (1).jpeg" alt="Gallery 1" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-seedling"></i><span>IMG 1</span></div>
+          </div>
+          <div class="gallery-slide">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.11 AM (2).jpeg" alt="Gallery 2" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-mortar-pestle"></i><span>IMG 2</span></div>
+          </div>
+          <div class="gallery-slide">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.11 AM.jpeg" alt="Gallery 3" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-leaf"></i><span>IMG 3</span></div>
+          </div>
+          <div class="gallery-slide">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.12 AM (1).jpeg" alt="Gallery 4" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-flask"></i><span>IMG 4</span></div>
+          </div>
+          <div class="gallery-slide">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.12 AM (2).jpeg" alt="Gallery 5" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-spa"></i><span>IMG 5</span></div>
+          </div>
+          <div class="gallery-slide">
+            <img src="./img/WhatsApp Image 2026-03-16 at 9.25.12 AM.jpeg" alt="Gallery 6" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="gallery-placeholder"><i class="fas fa-capsules"></i><span>IMG 6</span></div>
+          </div>
+        </div>
+        <button class="gallery-arrow gallery-prev" onclick="gallerySlide(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="gallery-arrow gallery-next" onclick="gallerySlide(1)"><i class="fas fa-chevron-right"></i></button>
+        <div class="gallery-dots" id="galleryDots"></div>
+      </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="section" id="products">
+      <div class="section-header">
+        <div class="label"><i class="fas fa-star"></i> بہترین پروڈکٹس</div>
+        <h2>نمایاں پروڈکٹس</h2>
+        <p>لطیف دواخانہ کے مشہور اور آزمودہ ہربل پروڈکٹس</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="products-grid">
+
+        <div class="product-card" data-cat="joron" onclick="openProductPopup('خمیرہ ابریشم','گھبراہٹ اور دل کی دھڑکن کے لیے خاص قدرتی فارمولا۔ دل اور دماغ کو طاقت دیتا ہے- یادداشت بہتر بناتا ہے- کمزوری اور تھکن دور کرتا ہے۔','850','product1.jpg','بیسٹ سیلر',this)">
+          <div class="product-badge gold">بیسٹ سیلر</div>
+          <div class="product-img">
+            <img src="./product img/خمیرہ ابریشم.png" alt="جوڑوں کا مرہم" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌿</div>
+          </div>
+          <div class="product-body">
+            <h>خمیرہ ابریشم</h3>
+            <p>  گھبراہٹ اور دل کی دھڑکن کے لیے خاص قدرتی فارمولا</p>
+            <div class="product-footer">
+              <div class="price">850 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('جوڑوں کا مرہم','گھبراہٹ اور دل کی دھڑکن کے لیے خاص قدرتی فارمولا۔ اس مرہم میں قدیم جڑی بوٹیاں شامل ہیں جو درد اور سوزش کو ختم کرتی ہیں۔','850','product1.jpg','بیسٹ سیلر',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="sugar" onclick="openProductPopup('معجون فلسفہ','مردانہ کمزوری کے لیے مفید- اعصاب کو طاقت دیتا ہے- جسمانی کمزوری دور کرتا ہے- ازدواجی طاقت بہتر بناتا ہے۔','1200','product2.jpg','مقبول',this)">
+          <div class="product-badge">معجون فلسفہ</div>
+          <div class="product-img">
+            <img src="./product img/معجون فلسفہ.png" alt="شوگر کنٹرول نسخہ" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🍃</div>
+          </div>
+          <div class="product-body">
+            <h3>معجون فلسفہ</h3>
+            <p>مردانہ کمزوری کے لیے نسخہ</p>
+            <div class="product-footer">
+              <div class="price">1200 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('شوگر کنٹرول نسخہ','بلڈ شوگر کو قدرتی طور پر کنٹرول کرنے کا نسخہ۔ روزمرہ کی زندگی میں شوگر لیول نارمل رکھنے کے لیے مفید۔','1200','product2.jpg','مقبول',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="sugar" onclick="openProductPopup('حبِ ممسک','اعصاب کو طاقت دیتا ہے- مردانہ کمزوری کے لیے مفید-جسمانی کمزوری دور کرتا ہے-ازدواجی طاقت بہتر بناتا ہے','950','product3.jpg','',this)">
+          <div class="product-img">
+            <img src="./product img/حبِ ممسک.png" alt="بی پی نارمل فارمولا" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌱</div>
+          </div>
+          <div class="product-body">
+            <h3>حبِ ممسک</h3>
+            <p>سرعتِ انزال میں فائدہ مند نسخہ</p>
+            <div class="product-footer">
+              <div class="price">950 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('اطریفل اسطوخدوس','ہائی بلڈ پریشر کے لیے آزمودہ ہربل نسخہ۔ روزمرہ استعمال سے بی پی نارمل رہتا ہے۔','950','product3.jpg','',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dimagh" onclick="openProductPopup('اطریفل اسطوخدوس',' دماغ کو طاقت دیتا ہے- نزلہ اور زکام میں فائدہ دیتا ہے-دماغی سکون دیتا ہے -سر درد میں مفید','700','product4.jpg','نیا',this)">
+          <div class="product-badge gold">نیا</div>
+          <div class="product-img">
+            <img src="./product img/اطریفل اسطوخدوس.png" alt="دماغ تیز تیل" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌾</div>
+          </div>
+          <div class="product-body">
+            <h3>اطریفل اسطوخدوس</h3>
+            <p>نزلہ اور زکام میں فائدہ دیتا ہے</p>
+            <div class="product-footer">
+              <div class="price">700 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('دماغ تیز تیل','یادداشت مضبوط کرنے اور توجہ بڑھانے کے لیے خاص قدرتی تیل۔ بچوں اور بزرگوں دونوں کے لیے مفید۔','700','product4.jpg','نیا',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dil" onclick="openProductPopup('شربت بزوری','گردوں اور مثانے کے مسائل میں مفید-پیشاب کی جلن میں فائدہ-جسم کی گرمی کم کرتا ہے','650','product5.jpg','',this)">
+          <div class="product-img">
+            <img src="./product img/شربت بزوری.png" alt="خون صاف شربت" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🍀</div>
+          </div>
+          <div class="product-body">
+            <h3>شربت بزوری</h3>
+            <p>گردوں اور مثانے کے مسائل میں مفید</p>
+            <div class="product-footer">
+              <div class="price">650 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('خون صاف شربت','خون صاف کرنے اور جلد چمکانے کے لیے مشہور نسخہ۔ جلد کی بیماریوں میں بھی مفید۔','650','product5.jpg','',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="dimagh" onclick="openProductPopup('سفوفِ مغلظ','-جسمانی کمزوری دور کرتا ہے-سرعتِ انزال میں فائدہ-مردانہ طاقت بڑھاتا ہے','580','product6.jpg','ٹاپ ریٹڈ',this)">
+          <div class="product-badge">ٹاپ ریٹڈ</div>
+          <div class="product-img">
+            <img src="./product img/سفوفِ مغلظ.png" alt="نیند آور چورن" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌺</div>
+          </div>
+          <div class="product-body">
+            <h3>سفوفِ مغلظ</h3>
+            <p>جسمانی کمزوری دور کرتا ہے</p>
+            <div class="product-footer">
+              <div class="price">580 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('نیند آور چورن','بے خوابی اور اسٹریس کے لیے پر سکون قدرتی نسخہ۔ رات کو چین کی نیند کے لیے استعمال کریں۔','580','product6.jpg','ٹاپ ریٹڈ',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="weight" onclick="openProductPopup('سفوفِ جریان','جریان (مردانہ کمزوری) میں مفید-احتلام (Night Fall) کو کم کرنے میں مددگار-اعصابی کمزوری کو دور کرتا ہے-جسمانی طاقت بڑھاتا ہے-ازدواجی صحت کو بہتر بناتا ہے','1100','product7.jpg','',this)">
+          <div class="product-img">
+            <img src="./product img/سفوفِ جریان.png" alt="وزن کم فارمولا" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌿</div>
+          </div>
+          <div class="product-body">
+            <h3>سفوفِ جریان</h3>
+            <p>احتلام (Night Fall) کو کم کرنے میں مددگار</p>
+            <div class="product-footer">
+              <div class="price">1100 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('وزن کم فارمولا','موٹاپے سے نجات کے لیے خاص ہربل کمبینیشن۔ قدرتی اجزاء سے تیار فارمولا جو میٹابولزم کو تیز کرتا ہے۔','1100','product7.jpg','',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card" data-cat="chamri" onclick="openProductPopup('کشتہ فولاد','چہرے کی زردی اور کمزوری کو کم کرتا ہے-بھوک بڑھانے میں مدد دیتا ہے-جسم میں طاقت اور توانائی پیدا کرتا ہے-جسمانی کمزوری کو دور کرتا ہے-خون کی کمی (انیمیا) میں مفید','450','product8.jpg','',this)">
+          <div class="product-img">
+            <img src="./product img/کشتہ فولاد.png" alt="بالوں کا تیل" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="product-img-placeholder" style="display:none;font-size:72px;">🌻</div>
+          </div>
+          <div class="product-body">
+            <h3>کشتہ فولاد</h3>
+            <p>چہرے کی زردی اور کمزوری کو کم کرتا ہے</p>
+            <div class="product-footer">
+              <div class="price">450 <span>روپے</span></div>
+              <button class="btn-add" onclick="event.stopPropagation();openProductPopup('بالوں کا تیل','بالوں کو مضبوط کرنے اور گرنے سے روکنے کا نسخہ۔ قدرتی جڑی بوٹیوں سے تیار خاص تیل جو بالوں کی جڑوں کو مضبوط کرتا ہے۔','450','product8.jpg','',this)"><i class="fas fa-plus"></i> آرڈر</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ABOUT HAKIM -->
+    <section class="section" id="about">
+      <div class="about-section">
+
+        <div class="about-img-wrap">
+          <div class="about-img">
+            <img src="./WhatsApp Image 2026-03-15 at 7.45.04 PM.jpeg" alt="Hakeem Muhammad Latif Attari" style="width:100%;height:100%;object-fit:cover;object-position:center;border-radius:20px;position:absolute;inset:0;" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="about-img-inner">
+              <i class="fas fa-user-md"></i>
+              <span>لطیف دواخانہ</span>
+            </div>
+          </div>
+          <div class="exp-badge">
+            <span class="num">14+</span>
+            <span class="txt">سال<br>تجربہ</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <div class="subtitle"><i class="fas fa-leaf"></i> حکیم محمد لطیف عطاری کے بارے میں</div>
+          <h2>حکیم محمد لطیف عطاری</h2>
+          <p>
+            حکیم محمد لطیف عطاری کو 14 سال سے زیادہ کا تجربہ ہے قدرتی دوا سازی میں۔ انہوں نے اپنی زندگی قدیم حکمت کی خدمت کے لیے وقف کی ہوئی ہے اور ہزاروں مریضوں کو شفا دی ہے۔
+          </p>
+          <p>
+            حکیم محمد لطیف عطاری ایک تجربہ کار یونانی حکیم ہیں جو قدرتی اور روایتی طب کے ذریعے لوگوں کا علاج کرتے ہیں۔ انہیں جڑی بوٹیوں اور یونانی ادویات کا گہرا علم ہے اور وہ مختلف بیماریوں کے علاج میں مہارت رکھتے ہیں۔
+          </p>
+          <p>
+            لوگوں کو قدرتی طریقے سے صحت مند بنانا اور بغیر مضر اثرات کے علاج فراہم کرنا ہے۔ ان کے دواخانے میں معدے کے مسائل، جوڑوں کے درد، کمزوری، جلدی امراض اور دیگر بیماریوں کا علاج یونانی ادویات کے ذریعے کیا جاتا ہے۔
+          </p>
+          <p>
+            وہ خالص جڑی بوٹیوں اور خاص قدرتی فارمولوں سے تیار کردہ ادویات استعمال کرتے ہیں تاکہ مریضوں کو بہتر اور دیرپا فائدہ حاصل ہو۔ ان کا دواخانہ مریضوں کی خدمت اور صحت کی بہتری کے لیے وقف ہے۔
+          </p>
+          <p>
+            لطیف دواخانہ کے نسخے خالص جڑی بوٹیوں اور سالوں کی ریسرچ پر مشتمل ہیں۔ ہر پروڈکٹ اپنے آپ میں ایک مکمل علاج ہے — کسی کیمیکل یا سائیڈ ایفیکٹ کے بغیر۔
+          </p>
+
+          <div class="about-stats">
+            <div class="stat-item">
+              <i class="fas fa-users"></i>
+              <div>
+                <h4>550+</h4>
+                <p>خوش مریض</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-flask"></i>
+              <div>
+                <h4>100+</h4>
+                <p>قدرتی نسخے</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-award"></i>
+              <div>
+                <h4>14+</h4>
+                <p>سال تجربہ</p>
+              </div>
+            </div>
+            <div class="stat-item">
+              <i class="fas fa-leaf"></i>
+              <div>
+                <h4>100%</h4>
+                <p>قدرتی اجزاء</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="section-header">
+        <div class="label"><i class="fas fa-star"></i> ہمارے خوش مریض</div>
+        <h2>ان کی کہانیاں</h2>
+        <p>ہزاروں لوگوں نے لطیف دواخانہ کے نسخوں سے شفا پائی — یہ ہیں ان کی اپنی زبانی</p>
+        <div class="divider"></div>
+      </div>
+      <div class="testimonials-slider">
+        <div class="testimonials-track" id="testimonialsTrack">
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"مجھے 10 سال سے گھٹنوں کا درد تھا۔ لطیف دواخانہ کا جوڑوں کا مرہم استعمال کیا، 3 مہینے میں فرق آیا۔ اللہ حکیم محمد لطیف عطاری کو جزائے خیر دے۔"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <strong>Muhammad Aslam</strong>
+                <span>52/3R اوکاڑہ، پنجاب</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"شوگر کنٹرول نسخہ کمال کا ہے! میرا شوگر لیول جو 300 سے اوپر تھا، 2 مہینے میں نارمل ہو گیا۔ بالکل قدرتی اور محفوظ ہے۔"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <strong>Haji Bashir Ahmed</strong>
+                <span>فیصل آباد، پنجاب</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"میری بیٹی کے بالوں کا گرنا رک گیا بالوں کے تیل سے۔ پہلے بہت زیادہ گرتے تھے، اب ماشاءاللہ ٹھیک ہیں۔ ڈیلیوری بھی جلدی آئی۔"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user-circle"></i></div>
+              <div>
+                <strong>Nasreen Bibi</strong>
+                <span>ملتان، پنجاب</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★☆</div>
+            <p class="testi-text">"بی پی نارمل فارمولا سے میرا بی پی کنٹرول میں ہے۔ 6 مہینے ہو گئے ہیں باقاعدہ استعمال کر رہے ہیں۔ حکیم صاحب بہت محنت کرتے ہیں اور نتیجہ دیتے ہیں۔"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <strong>Chaudhry Imran</strong>
+                <span>گوجرانوالہ</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"نیند آور چورن نے میری نیند واپس دی۔ مہینوں سے سو نہیں پا رہا تھا، پہلی رات ہی فرق آیا۔ یہ نسخہ سچ میں کمال کا ہے!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user"></i></div>
+              <div>
+                <strong>Asif Mehmood</strong>
+                <span>راولپنڈی</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card">
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-text">"وزن کم فارمولا سے 4 مہینے میں 12 کلو کم کیے، اور کوئی سائیڈ ایفیکٹ نہیں۔ لطیف دواخانہ کا نسخہ بالکل قدرتی اور محفوظ ہے۔ بہت شکریہ!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar"><i class="fas fa-user-circle"></i></div>
+              <div>
+                <strong>Sadia Perveen</strong>
+                <span>کراچی</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="testi-nav">
+          <button class="testi-btn" onclick="testiSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" onclick="testiSlide(1)"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG SECTION -->
+    <section class="section blog-section" id="blog">
+      <div class="section-header">
+        <div class="label"><i class="fas fa-blog"></i> لطیف دواخانہ کا بلاگ</div>
+        <h2>صحت کے نسخے اور معلومات</h2>
+        <p>قدرتی علاج، جڑی بوٹیوں اور صحت سے متعلق اہم معلومات — حکیم محمد لطیف عطاری کی زبانی</p>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid">
+
+        <div class="blog-card">
+          <div class="blog-img">
+            <div class="blog-img-placeholder"><i class="fas fa-seedling"></i></div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar-alt"></i> مارچ 2025 | <i class="fas fa-user"></i> حکیم م۔ لطیف عطاری</div>
+            <h3>شوگر کنٹرول کے لیے 5 بہترین جڑی بوٹیاں</h3>
+            <p>ذیابیطس اور شوگر کے مریضوں کے لیے قدرتی نسخے جو بلڈ شوگر کو کنٹرول میں رکھتے ہیں بغیر کسی سائیڈ ایفیکٹ کے...</p>
+            <a href="https://wa.me/923287458137?text=Assalam%20u%20Alaikum%20Hakim%20Sahib!%20Sugar%20Control%20ke%20baare%20mein%20mashwara%20chahiye." target="_blank" class="blog-read-btn"><i class="fab fa-whatsapp"></i> مشورہ کریں</a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-img" style="background: linear-gradient(135deg,#1a4a2e,#3a9e66);">
+            <div class="blog-img-placeholder"><i class="fas fa-brain"></i></div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar-alt"></i> فروری 2025 | <i class="fas fa-user"></i> حکیم م۔ لطیف عطاری</div>
+            <h3>دماغ کی کمزوری — قدرتی علاج</h3>
+            <p>یادداشت کی کمزوری، توجہ کا نہ ہونا اور نیند کی کمی — ان سب کے لیے جڑی بوٹیوں سے لطیف دواخانہ کا اثر دار نسخہ...</p>
+            <a href="https://wa.me/923287458137?text=Assalam%20u%20Alaikum%20Hakim%20Sahib!%20Dimagh%20ki%20Kamzori%20ke%20baare%20mein%20mashwara%20chahiye." target="_blank" class="blog-read-btn"><i class="fab fa-whatsapp"></i> مشورہ کریں</a>
+          </div>
+        </div>
+
+        <div class="blog-card">
+          <div class="blog-img" style="background: linear-gradient(135deg,#2d7a4f,#c9a84c);">
+            <div class="blog-img-placeholder"><i class="fas fa-weight"></i></div>
+          </div>
+          <div class="blog-body">
+            <div class="blog-meta"><i class="fas fa-calendar-alt"></i> جنوری 2025 | <i class="fas fa-user"></i> حکیم م۔ لطیف عطاری</div>
+            <h3>وزن کم کرنے کا قدرتی طریقہ</h3>
+            <p>موٹاپے سے نجات — کوئی سخت ڈائیٹ نہیں، کوئی سائیڈ ایفیکٹ نہیں۔ صرف جڑی بوٹیاں اور قدرتی نسخے جو میٹابولزم کو تیز کرتے ہیں...</p>
+            <a href="https://wa.me/923287458137?text=Assalam%20u%20Alaikum%20Hakim%20Sahib!%20Wazan%20Kam%20karne%20ke%20baare%20mein%20mashwara%20chahiye." target="_blank" class="blog-read-btn"><i class="fab fa-whatsapp"></i> مشورہ کریں</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="section-header">
+        <div class="label"><i class="fas fa-phone-alt"></i> ہم سے رابطہ کریں</div>
+        <h2>لطیف دواخانہ سے رابطہ</h2>
+        <p>کوئی بھی سوال یا مشورے کے لیے ہم سے سیدھا رابطہ کریں — ہم ہمیشہ حاضر ہیں</p>
+        <div class="divider"></div>
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-info-col">
+          <div class="contact-info-card">
+            <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+            <div class="contact-info-body">
+              <h4>فون / کال</h4>
+              <a href="tel:+923006953473">03006953473</a>
+              <p>صبح 9 بجے سے شام 7 بجے تک</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" style="background:linear-gradient(135deg,#25d366,#1fb358);"><i class="fab fa-whatsapp"></i></div>
+            <div class="contact-info-body">
+              <h4>واٹس ایپ</h4>
+              <a href="https://wa.me/923287458137" target="_blank">03287458137</a>
+              <p>واٹس ایپ پر میسج کریں — جلدی جواب ملے گا</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" style="background:linear-gradient(135deg,#c9a84c,#e8c97a);color:#1a4a2e;"><i class="fas fa-envelope"></i></div>
+            <div class="contact-info-body">
+              <h4>ای میل</h4>
+              <a href="mailto:mudassar523r@gmail.com">mudassar523r@gmail.com</a>
+              <p>ای میل کے ذریعے بھی رابطہ کر سکتے ہیں</p>
+            </div>
+          </div>
+          <div class="contact-info-card">
+            <div class="contact-info-icon" style="background:linear-gradient(135deg,#e74c3c,#c0392b);"><i class="fas fa-map-marker-alt"></i></div>
+            <div class="contact-info-body">
+              <h4>پتہ / ایڈریس</h4>
+              <p style="color:var(--text-dark);font-weight:700;">52/3R اوکاڑہ، پنجاب، پاکستان</p>
+              <p>ہوم ڈیلیوری پاکستان میں دستیاب ہے</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-col">
+          <div class="contact-form-card">
+            <h3><i class="fas fa-paper-plane"></i> ہمارے ساتھ بات کریں</h3>
+            <p>اپنا مسئلہ لکھیں — حکیم محمد لطیف عطاری خود جواب دیں گے</p>
+            <div class="contact-form">
+              <div class="cf-row">
+                <input type="text" id="cf_name" placeholder="آپ کا نام *" class="cf-input">
+              </div>
+              <div class="cf-row">
+                <input type="tel" id="cf_phone" placeholder="فون نمبر *" class="cf-input">
+              </div>
+              <div class="cf-row">
+                <textarea id="cf_msg" placeholder="اپنا مسئلہ یا سوال لکھیں..." class="cf-input cf-textarea" rows="4"></textarea>
+              </div>
+              <button class="cf-submit-btn" onclick="sendContactWA()">
+                <i class="fab fa-whatsapp"></i> واٹس ایپ پر بھیجیں
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="footer-bottom">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <h3><i class="fas fa-leaf"></i> لطیف دواخانہ</h3>
+          <p>قدیم حکمت اور قدرتی جڑی بوٹیوں سے تیار دوائیں۔ ہمارے نسخے آزمودہ اور 100% قدرتی ہیں۔</p>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://wa.me/923287458137" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4><i class="fas fa-link"></i> فوری لنکس</h4>
+          <ul>
+            <li><a href="#"><i class="fas fa-chevron-right"></i> ہوم</a></li>
+            <li><a href="#products"><i class="fas fa-chevron-right"></i> پروڈکٹس</a></li>
+            <li><a href="#about"><i class="fas fa-chevron-right"></i> ہمارے بارے میں</a></li>
+            <li><a href="#blog"><i class="fas fa-chevron-right"></i> بلاگ</a></li>
+            <li><a href="#contact"><i class="fas fa-chevron-right"></i> رابطہ</a></li>
+            <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> تبصرے</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4><i class="fas fa-map-marker-alt"></i> رابطہ</h4>
+          <ul>
+            <li><a href="tel:+923287458137"><i class="fas fa-phone"></i> 03287458137</a></li>
+            <li><a href="https://wa.me/923287458137" target="_blank"><i class="fab fa-whatsapp"></i> واٹس ایپ کریں</a></li>
+            <li><a href="mailto:mudassar523r@gmail.com"><i class="fas fa-envelope"></i> mudassar523r@gmail.com</a></li>
+            <li><a href="#"><i class="fas fa-map-marker-alt"></i> 52/3R اوکاڑہ، پاکستان</a></li>
+            <li><a href="#"><i class="fas fa-clock"></i> ہفتہ تا جمعرات 9 بجے تا 7 بجے</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2025 لطیف دواخانہ۔ سب حقوق محفوظ ہیں۔</span>
+        <span>محبت <i class="fas fa-heart"></i> کے ساتھ بنایا گیا — پاکستان</span>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<!-- PRODUCT POPUP -->
+<div class="popup-overlay" id="productPopup" onclick="closePopupOutside(event)">
+  <div class="popup-box">
+    <button class="popup-close" onclick="closePopup()"><i class="fas fa-times"></i></button>
+    <div class="popup-img" id="popupImg">
+      <img id="popupImgTag" src="" alt="" onerror="this.style.display='none';document.getElementById('popupImgPlaceholder').style.display='flex'">
+      <div class="popup-img-placeholder" id="popupImgPlaceholder" style="display:none;">🌿</div>
+    </div>
+    <div class="popup-body">
+      <div id="popupBadge" class="popup-badge" style="display:none;"></div>
+      <h2 id="popupTitle">پروڈکٹ کا نام</h2>
+      <p id="popupDesc">تفصیل یہاں</p>
+      <div class="popup-price" id="popupPrice">0 <span>روپے</span></div>
+      <div class="popup-name-row">
+        <label><i class="fas fa-user"></i> آپ کا نام (ضروری ہے):</label>
+        <input type="text" id="popupCustomerName" placeholder="اپنا نام لکھیں...">
+      </div>
+      <div class="popup-qty-row">
+        <label><i class="fas fa-box"></i> تعداد:</label>
+        <div class="qty-control">
+          <button class="qty-btn" onclick="changeQty(-1)">−</button>
+          <input class="qty-num" type="number" id="popupQty" value="1" min="1" max="99" readonly>
+          <button class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+      </div>
+      <button class="btn-order-wa" onclick="placeOrder()">
+        <i class="fab fa-whatsapp"></i> واٹس ایپ پر آرڈر کریں
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ORDERS PANEL -->
+<div class="orders-overlay" id="ordersOverlay" onclick="closeOrdersPanel()"></div>
+<div class="orders-panel" id="ordersPanel">
+  <div class="orders-header">
+    <h3><i class="fas fa-list-alt"></i> میرے آرڈرز</h3>
+    <button class="orders-close" onclick="closeOrdersPanel()"><i class="fas fa-times"></i></button>
+  </div>
+  <div class="orders-body" id="ordersBody">
+    <div class="orders-empty" id="ordersEmpty">
+      <i class="fas fa-shopping-basket"></i>
+      <p>ابھی کوئی آرڈر نہیں ہے۔<br>کوئی پروڈکٹ منتخب کریں۔</p>
+    </div>
+  </div>
+  <div class="orders-footer" id="ordersFooter" style="display:none;">
+    <div class="orders-total">
+      <span>کل:</span>
+      <span id="ordersTotal">0 روپے</span>
+    </div>
+    <button class="btn-wa-all" onclick="sendAllOrdersToWhatsApp()">
+      <i class="fab fa-whatsapp"></i> سب آرڈرز واٹس ایپ پر بھیجیں
+    </button>
+  </div>
+</div>
+
+<!-- BACK TO TOP -->
+<button id="backToTop" title="Upar Jaayein"><i class="fas fa-arrow-up"></i></button>
+
+<script>
+  function sendContactWA() {
+    const name = document.getElementById('cf_name').value.trim();
+    const phone = document.getElementById('cf_phone').value.trim();
+    const msg = document.getElementById('cf_msg').value.trim();
+    if (!name) { document.getElementById('cf_name').focus(); alert('اپنا نام لکھیں!'); return; }
+    if (!phone) { document.getElementById('cf_phone').focus(); alert('فون نمبر لکھیں!'); return; }
+    const text = `Assalam u Alaikum Hakeem Muhammad Latif Attari Sahib!\n\n*نئی انکوائری:*\n👤 نام: ${name}\n📞 فون: ${phone}\n💬 مسئلہ: ${msg || 'N/A'}\n\nکرم کرکے جواب دیں۔ شکریہ! 🌿`;
+    window.open(`https://wa.me/923287458137?text=${encodeURIComponent(text)}`, '_blank');
+  }
+
+  // ── WHATSAPP NUMBER — YAHAN APNA NUMBER DAALEN ──
+  const WA_NUMBER = '923287458137';
+
+  // ── MOBILE SIDEBAR ──
+  function openMobSidebar() {
+    document.getElementById('mobSidebar').classList.add('open');
+    document.getElementById('mobOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMobSidebar() {
+    document.getElementById('mobSidebar').classList.remove('open');
+    document.getElementById('mobOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // ── GALLERY SLIDESHOW ──
+  (function() {
+    const slides = document.querySelectorAll('.gallery-slide');
+    const dotsContainer = document.getElementById('galleryDots');
+    let cur = 0;
+
+    // Create dots
+    slides.forEach((_, i) => {
+      const d = document.createElement('button');
+      d.className = 'gallery-dot' + (i === 0 ? ' active' : '');
+      d.onclick = () => goGallery(i);
+      dotsContainer.appendChild(d);
+    });
+
+    function goGallery(n) {
+      slides[cur].classList.remove('active');
+      dotsContainer.children[cur].classList.remove('active');
+      cur = (n + slides.length) % slides.length;
+      slides[cur].classList.add('active');
+      dotsContainer.children[cur].classList.add('active');
+    }
+
+    window.gallerySlide = function(dir) { goGallery(cur + dir); };
+
+    // Auto-slide every 3.5s
+    setInterval(() => goGallery(cur + 1), 3500);
+  })();
+
+  // ── TESTIMONIALS SLIDER ──
+  (function() {
+    const cards = document.querySelectorAll('.testimonial-card');
+    const dotsContainer = document.getElementById('testiDots');
+    const track = document.getElementById('testimonialsTrack');
+    let cur = 0;
+    let perView = getPerView();
+
+    function getPerView() {
+      if (window.innerWidth <= 900) return 1;
+      if (window.innerWidth <= 1100) return 2;
+      return 3;
+    }
+
+    const totalPages = Math.ceil(cards.length / perView);
+
+    for (let i = 0; i < totalPages; i++) {
+      const d = document.createElement('button');
+      d.className = 'testi-dot' + (i === 0 ? ' active' : '');
+      d.onclick = () => goTesti(i);
+      dotsContainer.appendChild(d);
+    }
+
+    function goTesti(page) {
+      page = (page + totalPages) % totalPages;
+      cur = page;
+      dotsContainer.querySelectorAll('.testi-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === cur);
+      });
+      const offset = cur * perView;
+      cards.forEach((c, i) => {
+        c.style.display = (i >= offset && i < offset + perView) ? 'block' : 'none';
+      });
+    }
+
+    goTesti(0);
+
+    window.testiSlide = function(dir) { goTesti(cur + dir); };
+
+    // Auto-advance every 5s
+    setInterval(() => goTesti(cur + 1), 5000);
+
+    window.addEventListener('resize', () => {
+      perView = getPerView();
+      goTesti(0);
+    });
+  })();
+
+  // ── PRODUCT POPUP ──
+  let currentProduct = null;
+
+  function openProductPopup(title, desc, price, imgSrc, badge, clickedEl) {
+    currentProduct = { title, desc, price, imgSrc, badge };
+    document.getElementById('popupTitle').textContent = title;
+    document.getElementById('popupDesc').innerHTML = desc;
+    document.getElementById('popupPrice').innerHTML = price + ' <span>روپے</span>';
+    document.getElementById('popupQty').value = 1;
+    document.getElementById('popupCustomerName').value = '';
+
+    const imgTag = document.getElementById('popupImgTag');
+    const imgPlaceholder = document.getElementById('popupImgPlaceholder');
+
+    // Card ke andar se actual loaded image lo
+    let actualSrc = imgSrc;
+    if (clickedEl) {
+      const card = clickedEl.closest('.product-card');
+      const cardImg = card ? card.querySelector('.product-img img') : null;
+      if (cardImg && cardImg.complete && cardImg.naturalWidth > 0) {
+        actualSrc = cardImg.src;
+      }
+    }
+
+    if (actualSrc) {
+      imgTag.src = actualSrc;
+      imgTag.style.display = 'block';
+      imgPlaceholder.style.display = 'none';
+      imgTag.onerror = function() {
+        this.style.display = 'none';
+        imgPlaceholder.style.display = 'flex';
+      };
+    } else {
+      imgTag.style.display = 'none';
+      imgPlaceholder.style.display = 'flex';
+    }
+
+    const badgeEl = document.getElementById('popupBadge');
+    if (badge) {
+      badgeEl.textContent = badge;
+      badgeEl.style.display = 'inline-block';
+      badgeEl.className = 'popup-badge' + (badge === 'Best Seller' || badge === 'New' ? ' gold' : '');
+    } else {
+      badgeEl.style.display = 'none';
+    }
+
+    document.getElementById('productPopup').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closePopup() {
+    document.getElementById('productPopup').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function closePopupOutside(e) {
+    if (e.target === document.getElementById('productPopup')) closePopup();
+  }
+
+  function changeQty(dir) {
+    const qtyInput = document.getElementById('popupQty');
+    let val = parseInt(qtyInput.value) + dir;
+    if (val < 1) val = 1;
+    if (val > 99) val = 99;
+    qtyInput.value = val;
+  }
+
+  // ── ORDERS SYSTEM ──
+  let orders = [];
+
+  function placeOrder() {
+    const name = document.getElementById('popupCustomerName').value.trim();
+    if (!name) {
+      document.getElementById('popupCustomerName').focus();
+      document.getElementById('popupCustomerName').style.borderColor = '#e74c3c';
+      setTimeout(() => document.getElementById('popupCustomerName').style.borderColor = '', 2000);
+      alert('اپنا نام ضرور لکھیں!');
+      return;
+    }
+    const qty = parseInt(document.getElementById('popupQty').value);
+    const total = parseInt(currentProduct.price) * qty;
+
+    const msg = `Assalam u Alaikum Hakeem Muhammad Latif Attari Sahib!\n\n*نیا آرڈر:*\n👤 نام: ${name}\n📦 پروڈکٹ: ${currentProduct.title}\n🔢 مقدار: ${qty}\n💰 قیمت: ${currentProduct.price} RS x ${qty} = *${total} RS*\n\nمہربانی کرکے میرا آرڈر کنفرم کریں۔ شکریہ! 🌿`;
+    window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+
+    orders.push({ id: Date.now(), title: currentProduct.title, price: currentProduct.price, imgSrc: currentProduct.imgSrc, qty, name });
+    updateOrdersPanel();
+    closePopup();
+  }
+
+  function updateOrdersPanel() {
+    const body = document.getElementById('ordersBody');
+    const empty = document.getElementById('ordersEmpty');
+    const footer = document.getElementById('ordersFooter');
+    document.getElementById('ordersCount').textContent = orders.length;
+
+    if (orders.length === 0) {
+      body.innerHTML = '';
+      body.appendChild(empty);
+      empty.style.display = 'block';
+      footer.style.display = 'none';
+      return;
+    }
+
+    empty.style.display = 'none';
+    body.innerHTML = '';
+    let grandTotal = 0;
+
+    orders.forEach(ord => {
+      const lineTotal = parseInt(ord.price) * ord.qty;
+      grandTotal += lineTotal;
+      const div = document.createElement('div');
+      div.className = 'order-item';
+      div.innerHTML = `
+        <div class="order-item-img">
+          <img src="${ord.imgSrc}" alt="${ord.title}" onerror="this.style.display='none';this.parentElement.innerHTML='🌿'">
+        </div>
+        <div class="order-item-info">
+          <h4>${ord.title}</h4>
+          <p>${ord.name} • مقدار: ${ord.qty}</p>
+        </div>
+        <div class="order-item-price">${lineTotal} RS</div>
+        <button class="order-remove" onclick="removeOrder(${ord.id})"><i class="fas fa-trash"></i></button>
+      `;
+      body.appendChild(div);
+    });
+
+    document.getElementById('ordersTotal').textContent = grandTotal + ' روپے';
+    footer.style.display = 'block';
+  }
+
+  function removeOrder(id) {
+    orders = orders.filter(o => o.id !== id);
+    updateOrdersPanel();
+  }
+
+  function openOrdersPanel() {
+    document.getElementById('ordersPanel').classList.add('open');
+    document.getElementById('ordersOverlay').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeOrdersPanel() {
+    document.getElementById('ordersPanel').classList.remove('open');
+    document.getElementById('ordersOverlay').classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  function sendAllOrdersToWhatsApp() {
+    if (orders.length === 0) return;
+    let msg = 'Assalam u Alaikum Hakeem Muhammad Latif Attari Sahib!\n\n*میرے آرڈرز:*\n';
+    let grandTotal = 0;
+    orders.forEach((ord, i) => {
+      const lineTotal = parseInt(ord.price) * ord.qty;
+      grandTotal += lineTotal;
+      msg += `\n${i+1}. *${ord.title}*\n   👤 ${ord.name} | Qty: ${ord.qty} | ${lineTotal} RS\n`;
+    });
+    msg += `\n*Kul Total: ${grandTotal} RS*\n\nمہربانی کرکے کنفرم کریں۔ شکریہ! 🌿`;
+    window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
+  }
+
+  // ── PRODUCT CATEGORY FILTER ──
+  function filterCat(cat, btn) {
+    // Update active button
+    document.querySelectorAll('.cat-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    // Show/hide product cards
+    document.querySelectorAll('.product-card').forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.style.display = '';
+        card.style.animation = 'fadeInUp 0.4s ease both';
+      } else {
+        card.style.display = 'none';
+      }
+    });
+  }
+
+  // ── IMAGE SCROLL (drag to scroll) ──
+  (function() {
+    const track = document.querySelector('.img-scroll-track');
+    if (!track) return;
+    let isDown = false, startX, scrollLeft;
+    track.addEventListener('mousedown', e => {
+      isDown = true; track.classList.add('grabbing');
+      startX = e.pageX - track.offsetLeft;
+      scrollLeft = track.scrollLeft;
+    });
+    track.addEventListener('mouseleave', () => { isDown = false; track.classList.remove('grabbing'); });
+    track.addEventListener('mouseup', () => { isDown = false; track.classList.remove('grabbing'); });
+    track.addEventListener('mousemove', e => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - track.offsetLeft;
+      track.scrollLeft = scrollLeft - (x - startX) * 1.5;
+    });
+    // Touch support
+    track.addEventListener('touchstart', e => {
+      startX = e.touches[0].pageX - track.offsetLeft;
+      scrollLeft = track.scrollLeft;
+    });
+    track.addEventListener('touchmove', e => {
+      const x = e.touches[0].pageX - track.offsetLeft;
+      track.scrollLeft = scrollLeft - (x - startX);
+    });
+  })();
+
+  function scrollImages(dir) {
+    const track = document.querySelector('.img-scroll-track');
+    if (track) track.scrollBy({ left: dir * 220, behavior: 'smooth' });
+  }
+
+  // ── ACTIVE NAV on scroll ──
+  (function() {
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('nav ul li a');
+    const sideLinks = document.querySelectorAll('.mob-sidebar .sidebar-menu li a');
+
+    function setActive() {
+      let current = '';
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top <= 100) current = sec.id;
+      });
+      [...navLinks, ...sideLinks].forEach(a => {
+        a.classList.remove('active');
+        const href = a.getAttribute('href');
+        if (href === '#' + current || (current === '' && href === '#')) {
+          a.classList.add('active');
+        }
+      });
+    }
+    window.addEventListener('scroll', setActive, { passive: true });
+    setActive();
+  })();
+
+  // ── SMOOTH SCROLL for anchor links ──
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ── HERO SLIDER (main banner) ──
+  (function() {
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.slider-dot');
+    let cur = 0;
+    if (!slides.length) return;
+
+    function goSlide(n) {
+      slides[cur].classList.remove('active');
+      if (dots[cur]) dots[cur].classList.remove('active');
+      cur = (n + slides.length) % slides.length;
+      slides[cur].classList.add('active');
+      if (dots[cur]) dots[cur].classList.add('active');
+    }
+
+    window.changeSlide = function(dir) { goSlide(cur + dir); };
+    window.goToSlide = function(n) { goSlide(n); };
+
+    setInterval(() => goSlide(cur + 1), 4000);
+  })();
+
+  // ── SCROLL-IN ANIMATIONS ──
+  // Safe version — does NOT hide elements, only adds fade-in when they appear
+  (function() {
+    if (!window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll(
+      '.product-card, .cat-card, .testimonial-card, .stat-item, .blog-card, .contact-info-card, .section-header, .about-img-wrap, .about-text'
+    ).forEach(el => {
+      el.classList.add('anim-hidden');
+      observer.observe(el);
+    });
+  })();
+
+  // ── COUNTER ANIMATION (stats numbers) ──
+  (function() {
+    const counters = document.querySelectorAll('.home-stat-num, .stat-item h4');
+    if (!window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const text = el.textContent;
+        const num = parseInt(text.replace(/\D/g, ''));
+        const suffix = text.replace(/[\d]/g, '');
+        if (!num || el.dataset.counted) return;
+        el.dataset.counted = '1';
+        let start = 0;
+        const duration = 1500;
+        const step = Math.ceil(num / (duration / 16));
+        const timer = setInterval(() => {
+          start = Math.min(start + step, num);
+          el.textContent = start + suffix;
+          if (start >= num) clearInterval(timer);
+        }, 16);
+        observer.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => observer.observe(el));
+  })();
+
+  // ── BACK TO TOP BUTTON ──
+  (function() {
+    const btn = document.getElementById('backToTop');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+    }, { passive: true });
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // ── NAVBAR: hide on scroll down, show on scroll up ──
+  (function() {
+    const header = document.querySelector('header');
+    if (!header) return;
+    let lastY = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y > 80) {
+        header.style.transform = y > lastY ? 'translateY(-100%)' : 'translateY(0)';
+        header.style.transform = y > lastY ? 'translateY(-100%)' : 'translateY(0)';
+      } else {
+        header.style.transform = 'translateY(0)';
+      }
+      lastY = y;
+    }, { passive: true });
+  })();
+
+  // ── PRODUCT CARD HOVER ──
+  document.querySelectorAll('.product-card').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      const btn = card.querySelector('.btn-add');
+      if (btn) btn.style.opacity = '1';
+    });
+    card.addEventListener('mouseleave', () => {
+      const btn = card.querySelector('.btn-add');
+      if (btn) btn.style.opacity = '';
+    });
+  });
+
+  // ── SCROLL-IN ANIMATIONS ──
+  (function() {
+    if (!window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll(
+      '.product-card, .cat-card, .testimonial-card, .stat-item, .blog-card, .contact-info-card, .section-header, .about-img-wrap, .about-text'
+    ).forEach(el => {
+      el.classList.add('anim-hidden');
+      observer.observe(el);
+    });
+  })();
+
+  // ── COUNTER ANIMATION ──
+  (function() {
+    const counters = document.querySelectorAll('.home-stat-num, .stat-item h4');
+    if (!window.IntersectionObserver) return;
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        const el = entry.target;
+        const text = el.textContent;
+        const num = parseInt(text.replace(/\D/g, ''));
+        const suffix = text.replace(/[\d]/g, '');
+        if (!num || el.dataset.counted) return;
+        el.dataset.counted = '1';
+        let start = 0;
+        const duration = 1500;
+        const step = Math.ceil(num / (duration / 16));
+        const timer = setInterval(() => {
+          start = Math.min(start + step, num);
+          el.textContent = start + suffix;
+          if (start >= num) clearInterval(timer);
+        }, 16);
+        observer.unobserve(el);
+      });
+    }, { threshold: 0.5 });
+    counters.forEach(el => observer.observe(el));
+  })();
+
+  // ── BACK TO TOP ──
+  (function() {
+    const btn = document.getElementById('backToTop');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.style.display = window.scrollY > 400 ? 'flex' : 'none';
+    }, { passive: true });
+    btn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  })();
+
+  // ── NAVBAR hide on scroll down, show on scroll up ──
+  (function() {
+    const header = document.querySelector('header');
+    if (!header) return;
+    let lastY = 0;
+    window.addEventListener('scroll', () => {
+      const y = window.scrollY;
+      if (y > 80) {
+        header.style.transform = y > lastY ? 'translateY(-100%)' : 'translateY(0)';
+      } else {
+        header.style.transform = 'translateY(0)';
+      }
+      lastY = y;
+    }, { passive: true });
+  })();
+
+  // ── ACTIVE NAV on scroll ──
+  (function() {
+    const sections = document.querySelectorAll('section[id], footer[id]');
+    const navLinks = document.querySelectorAll('nav ul li a');
+    const sideLinks = document.querySelectorAll('.mob-sidebar .sidebar-menu li a');
+
+    function setActive() {
+      let current = '';
+      sections.forEach(sec => {
+        const top = sec.getBoundingClientRect().top;
+        if (top <= 100) current = sec.id;
+      });
+      [...navLinks, ...sideLinks].forEach(a => {
+        a.classList.remove('active');
+        const href = a.getAttribute('href');
+        if (href === '#' + current || (current === '' && href === '#')) {
+          a.classList.add('active');
+        }
+      });
+    }
+    window.addEventListener('scroll', setActive, { passive: true });
+    setActive();
+  })();
+
+  // ── SMOOTH SCROLL ──
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // ── IMAGE SCROLL drag ──
+  (function() {
+    const track = document.querySelector('.img-scroll-track');
+    if (!track) return;
+    let isDown = false, startX, scrollLeft;
+    track.addEventListener('mousedown', e => {
+      isDown = true; track.classList.add('grabbing');
+      startX = e.pageX - track.offsetLeft;
+      scrollLeft = track.scrollLeft;
+    });
+    track.addEventListener('mouseleave', () => { isDown = false; track.classList.remove('grabbing'); });
+    track.addEventListener('mouseup', () => { isDown = false; track.classList.remove('grabbing'); });
+    track.addEventListener('mousemove', e => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - track.offsetLeft;
+      track.scrollLeft = scrollLeft - (x - startX) * 1.5;
+    });
+    track.addEventListener('touchstart', e => {
+      startX = e.touches[0].pageX - track.offsetLeft;
+      scrollLeft = track.scrollLeft;
+    });
+    track.addEventListener('touchmove', e => {
+      const x = e.touches[0].pageX - track.offsetLeft;
+      track.scrollLeft = scrollLeft - (x - startX);
+    });
+  })();
+
+  function scrollImages(dir) {
+    const track = document.querySelector('.img-scroll-track');
+    if (track) track.scrollBy({ left: dir * 220, behavior: 'smooth' });
+  }
+
+</script>
+</body>
+</html>
